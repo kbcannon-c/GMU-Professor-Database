@@ -1,24 +1,33 @@
 {
- "generated_at": "2026-11-28T18:41:20.519083+00:00",
+ "generated_at": "2026-11-29T19:00:26.497373+00:00",
  "headline_count": 1,
  "summary": "1 story today, led by coverage of Politics & Government.",
  "items": [
   {
-   "title": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
-   "link": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss",
+   "title": "Los Angeles mom's split-second maternal instinct caught on camera during 5.0 earthquake",
+   "link": "https://www.foxnews.com/media/los-angeles-moms-split-second-maternal-instinct-caught-camera-5-0-earthquake",
    "tags": [
     "State & Local Government",
-    "Social Media & Disinformation",
-    "Extreme Weather & Natural Disasters",
-    "History & Historical Scholarship"
+    "Extreme Weather & Natural Disasters"
    ],
    "sources": [
     "BBC",
+    "Fox News",
     "The Guardian",
     "The New York Times"
    ],
-   "source_count": 3,
+   "source_count": 4,
    "experts": [
+    {
+     "name": "Holton, Anne",
+     "title": "Professor of Education",
+     "college": "Ed & Human Development",
+     "credentials": "JD",
+     "tier": "Primary",
+     "email": "aholton2@gmu.edu",
+     "profile_url": "https://cehd.gmu.edu/people/faculty/aholton2/",
+     "match_percentage": 41
+    },
     {
      "name": "Moller Ferreira, Celso",
      "title": "Professor",
@@ -27,17 +36,17 @@
      "tier": "Primary",
      "email": null,
      "profile_url": null,
-     "match_percentage": 51
+     "match_percentage": 41
     },
     {
-     "name": "Zagarri, Rosemarie",
-     "title": "University Professor of History",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MA, PhD",
+     "name": "Lattanzi, David A.",
+     "title": "Associate Professor",
+     "college": "Engineering & Computing",
+     "credentials": "BS, MS, PhD",
      "tier": "Primary",
-     "email": "rzagarri@gmu.edu",
-     "profile_url": "https://historyarthistory.gmu.edu/people/rzagarri",
-     "match_percentage": 42
+     "email": null,
+     "profile_url": "https://cec.gmu.edu/profiles/dlattanz",
+     "match_percentage": 32
     },
     {
      "name": "McAuliffe, Terence",
@@ -47,27 +56,17 @@
      "tier": "Primary",
      "email": null,
      "profile_url": "https://schar.gmu.edu/profiles/mcauliffe",
-     "match_percentage": 42
+     "match_percentage": 32
     },
     {
-     "name": "Holton, Anne",
-     "title": "Professor of Education",
-     "college": "Ed & Human Development",
-     "credentials": "JD",
-     "tier": "Primary",
-     "email": "aholton2@gmu.edu",
-     "profile_url": "https://cehd.gmu.edu/people/faculty/aholton2/",
-     "match_percentage": 34
-    },
-    {
-     "name": "Genetin-Pilawa, C. Joseph",
-     "title": "Associate Professor of History",
-     "college": "Humanities & Social Sciences",
+     "name": "Rozell, Mark",
+     "title": "Dean and Professor of Public Policy; Ruth D. Hazel and John T. Hazel",
+     "college": "Policy & Gov",
      "credentials": "BA, MA, PhD",
      "tier": "Primary",
-     "email": "cgenetin@gmu.edu",
-     "profile_url": "https://historyarthistory.gmu.edu/people/cgenetin",
-     "match_percentage": 34
+     "email": null,
+     "profile_url": "https://schar.gmu.edu/profiles/mrozell",
+     "match_percentage": 32
     }
    ],
    "category": "Politics & Government"
