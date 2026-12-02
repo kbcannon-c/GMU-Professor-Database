@@ -1,0 +1,396 @@
+{
+ "generated_at": "2026-12-02T08:29:50.388527+00:00",
+ "headline_count": 6,
+ "summary": "6 stories today, led by coverage of Politics & Government, Technology, and Economy & Business.",
+ "items": [
+  {
+   "title": "Young people furious after Democrats pick Schumer as majority leader: \u2018A vote for the status quo\u2019",
+   "link": "https://www.theguardian.com/us-news/2026/dec/01/chuck-schumer-democrats-young-voters",
+   "tags": [
+    "Elections & Voting",
+    "Congress & Legislation",
+    "Middle East",
+    "Healthcare Policy & Insurance"
+   ],
+   "sources": [
+    "BBC",
+    "Fox News",
+    "NPR",
+    "The Guardian",
+    "The New York Times"
+   ],
+   "source_count": 5,
+   "experts": [
+    {
+     "name": "Geloso, Vincent J.",
+     "title": "Assistant Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BS, MA, PhD",
+     "tier": "Primary",
+     "email": "vgeloso@gmu.edu",
+     "profile_url": "https://economics.gmu.edu/people/vgeloso",
+     "match_percentage": 48
+    },
+    {
+     "name": "Zagarri, Rosemarie",
+     "title": "University Professor of History",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "rzagarri@gmu.edu",
+     "profile_url": "https://historyarthistory.gmu.edu/people/rzagarri",
+     "match_percentage": 48
+    },
+    {
+     "name": "Martinelli, Cesar",
+     "title": "Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MS, PhD",
+     "tier": "Primary",
+     "email": "cmarti33@gmu.edu",
+     "profile_url": "https://economics.gmu.edu/people/cmarti33",
+     "match_percentage": 39
+    },
+    {
+     "name": "Mullen, Lincoln",
+     "title": "Director",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "lmullen@gmu.edu",
+     "profile_url": "https://historyarthistory.gmu.edu/people/lmullen",
+     "match_percentage": 39
+    },
+    {
+     "name": "Gopin, Marc",
+     "title": "James H. Laue Professor of World Religions",
+     "college": "Peace & Conflict",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "mgopin@gmu.edu",
+     "profile_url": "https://carterschool.gmu.edu/profiles/mgopin",
+     "match_percentage": 39
+    }
+   ],
+   "category": "Politics & Government"
+  },
+  {
+   "title": "Republican House speaker hails passage of landmark permitting bill; Trump expected to sign it into law \u2013 as it happened",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
+   "tags": [
+    "Congress & Legislation",
+    "Elections & Voting",
+    "Presidency & Executive Branch",
+    "Big Tech & Antitrust"
+   ],
+   "sources": [
+    "Fox News",
+    "NPR",
+    "The Guardian",
+    "The New York Times"
+   ],
+   "source_count": 4,
+   "experts": [
+    {
+     "name": "Rozell, Mark",
+     "title": "Dean and Professor of Public Policy; Ruth D. Hazel and John T. Hazel",
+     "college": "Policy & Gov",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://schar.gmu.edu/profiles/mrozell",
+     "match_percentage": 59
+    },
+    {
+     "name": "Dorpenyo, Isidore",
+     "title": "Associate Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MS, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": null,
+     "match_percentage": 42
+    },
+    {
+     "name": "Martinelli, Cesar",
+     "title": "Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MS, PhD",
+     "tier": "Primary",
+     "email": "cmarti33@gmu.edu",
+     "profile_url": "https://economics.gmu.edu/people/cmarti33",
+     "match_percentage": 42
+    },
+    {
+     "name": "Jaffer, Jamil",
+     "title": "Assistant Professor of Law; Founder and Executive Director",
+     "college": "Law",
+     "credentials": "BA, JD, MA",
+     "tier": "Primary",
+     "email": "jjaffer@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/jaffer_jamil_n",
+     "match_percentage": 41
+    },
+    {
+     "name": "Flores, Thomas E.",
+     "title": "Associate Professor and Director of Graduate Programs",
+     "college": "Peace & Conflict",
+     "credentials": "BA, PhD",
+     "tier": "Primary",
+     "email": "tflores2@gmu.edu",
+     "profile_url": "https://carterschool.gmu.edu/profiles/tflores2",
+     "match_percentage": 34
+    }
+   ],
+   "category": "Politics & Government"
+  },
+  {
+   "title": "Contractor and Configuration Errors Led to Nationwide Ground Stop, F.A.A. Chief Says",
+   "link": "https://www.nytimes.com/2026/12/01/us/faa-nationwide-ground-stop-routers.html",
+   "tags": [
+    "Aviation Safety & Air Transportation Systems",
+    "Transportation Engineering & Urban Mobility"
+   ],
+   "sources": [
+    "Ars Technica",
+    "NPR",
+    "The New York Times"
+   ],
+   "source_count": 3,
+   "experts": [
+    {
+     "name": "Sherry, Lance",
+     "title": "Associate Professor",
+     "college": "Engineering & Computing",
+     "credentials": "BS, MS, PhD",
+     "tier": "Primary",
+     "email": "lsherry@gmu.edu",
+     "profile_url": "https://cec.gmu.edu/profiles/lsherry",
+     "match_percentage": 32
+    },
+    {
+     "name": "Shortle, John F.",
+     "title": "Chair and Professor",
+     "college": "Engineering & Computing",
+     "credentials": "BS, MS, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://cec.gmu.edu/profiles/jshortle",
+     "match_percentage": 32
+    },
+    {
+     "name": "Venigalla, Mohan M.",
+     "title": "Professor",
+     "college": "Engineering & Computing",
+     "credentials": "BTech, MS, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://cec.gmu.edu/profiles/mvenigal",
+     "match_percentage": 32
+    }
+   ],
+   "category": "Technology"
+  },
+  {
+   "title": "One person missing and many others rescued as powerful storm hits southern California",
+   "link": "https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california",
+   "tags": [
+    "State & Local Government",
+    "Extreme Weather & Natural Disasters"
+   ],
+   "sources": [
+    "BBC",
+    "The Guardian",
+    "The New York Times"
+   ],
+   "source_count": 3,
+   "experts": [
+    {
+     "name": "Moller Ferreira, Celso",
+     "title": "Professor",
+     "college": "Engineering & Computing",
+     "credentials": "MS, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": null,
+     "match_percentage": 68
+    },
+    {
+     "name": "Rozell, Mark",
+     "title": "Dean and Professor of Public Policy; Ruth D. Hazel and John T. Hazel",
+     "college": "Policy & Gov",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://schar.gmu.edu/profiles/mrozell",
+     "match_percentage": 50
+    },
+    {
+     "name": "Holton, Anne",
+     "title": "Professor of Education",
+     "college": "Ed & Human Development",
+     "credentials": "JD",
+     "tier": "Primary",
+     "email": "aholton2@gmu.edu",
+     "profile_url": "https://cehd.gmu.edu/people/faculty/aholton2/",
+     "match_percentage": 32
+    },
+    {
+     "name": "Lattanzi, David A.",
+     "title": "Associate Professor",
+     "college": "Engineering & Computing",
+     "credentials": "BS, MS, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://cec.gmu.edu/profiles/dlattanz",
+     "match_percentage": 32
+    },
+    {
+     "name": "McAuliffe, Terence",
+     "title": "Distinguished Visiting Professor of Practice",
+     "college": "Policy & Gov",
+     "credentials": "BA, JD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://schar.gmu.edu/profiles/mcauliffe",
+     "match_percentage": 32
+    }
+   ],
+   "category": "Politics & Government"
+  },
+  {
+   "title": "Tennessee agrees to move killer Christa Pike out of isolation after survived execution",
+   "link": "https://www.foxnews.com/us/tennessee-agrees-move-killer-christa-pike-out-isolation-after-survived-execution",
+   "tags": [
+    "Housing & Real Estate"
+   ],
+   "sources": [
+    "Fox News",
+    "The Guardian",
+    "The New York Times"
+   ],
+   "source_count": 3,
+   "experts": [
+    {
+     "name": "Talleyrand Abrams, Regine",
+     "title": "Associate Professor of Education",
+     "college": "Ed & Human Development",
+     "credentials": "PhD",
+     "tier": "Secondary",
+     "email": "rtalleyr@gmu.edu",
+     "profile_url": "https://cehd.gmu.edu/people/faculty/rtalleyrand/",
+     "match_percentage": 65
+    },
+    {
+     "name": "Dillbary, J. Shahar",
+     "title": "Professor of Law; Associate Dean for Faculty Research",
+     "college": "Law",
+     "credentials": "BA, LLB, LLM, JSD",
+     "tier": "Secondary",
+     "email": "jdillbar@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/dillbary_j_shahar",
+     "match_percentage": 65
+    },
+    {
+     "name": "Kochan, Donald",
+     "title": "Professor of Law; Executive Director",
+     "college": "Law",
+     "credentials": "BA, JD",
+     "tier": "Secondary",
+     "email": "dkochan2@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/kochan_donald",
+     "match_percentage": 65
+    },
+    {
+     "name": "Kelly, Daniel B.",
+     "title": "Allison and Dorothy Rouse Dean; George Mason University Professor of Law",
+     "college": "Law",
+     "credentials": "BA, JD",
+     "tier": "Secondary",
+     "email": "lawdean@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/kelly_daniel",
+     "match_percentage": 65
+    },
+    {
+     "name": "D'Agostino, Laura",
+     "title": "Adjunct Professor",
+     "college": "Law",
+     "credentials": "BA, MA, JD",
+     "tier": "Secondary",
+     "email": "ldagosti@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/dagostino_laura",
+     "match_percentage": 65
+    }
+   ],
+   "category": "Economy & Business"
+  },
+  {
+   "title": "Top Republican accuses Jensen Huang of \u2018wilful blindness\u2019 after Nvidia CEO appears before House members",
+   "link": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+   "tags": [
+    "China & U.S.-China Relations"
+   ],
+   "sources": [
+    "Ars Technica",
+    "BBC",
+    "NPR",
+    "The Guardian",
+    "The New York Times"
+   ],
+   "source_count": 5,
+   "experts": [
+    {
+     "name": "Zhang, Ketian",
+     "title": "Associate Professor",
+     "college": "Policy & Gov",
+     "credentials": "BA, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://schar.gmu.edu/profiles/kzhang20",
+     "match_percentage": 91
+    },
+    {
+     "name": "Lucia Liu, Huwy-min",
+     "title": "Associate Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://soan.gmu.edu/people/hliu27",
+     "match_percentage": 82
+    },
+    {
+     "name": "Luo, Liang",
+     "title": "Chair",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "lluo5@gmu.edu",
+     "profile_url": "https://mcl.gmu.edu/people/lluo5",
+     "match_percentage": 82
+    },
+    {
+     "name": "Nair, Manjusha S.",
+     "title": "Associate Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
+     "tier": "Secondary",
+     "email": "mnair4@gmu.edu",
+     "profile_url": "https://globalaffairs.gmu.edu/people/mnair4",
+     "match_percentage": 65
+    },
+    {
+     "name": "Ramirez, Carlos D.",
+     "title": "Professor and Director of Graduate Programs",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, PhD",
+     "tier": "Secondary",
+     "email": "cramire2@gmu.edu",
+     "profile_url": "https://economics.gmu.edu/people/cramire2",
+     "match_percentage": 65
+    }
+   ],
+   "category": "Foreign Policy & Security"
+  }
+ ]
+}
