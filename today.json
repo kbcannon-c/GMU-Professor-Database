@@ -1,112 +1,106 @@
 {
- "generated_at": "2026-12-03T13:07:14.221078+00:00",
- "headline_count": 4,
- "summary": "4 stories today, led by coverage of Politics & Government and Health & Science.",
+ "generated_at": "2026-12-04T19:36:38.818882+00:00",
+ "headline_count": 3,
+ "summary": "3 stories today, led by coverage of Politics & Government.",
  "items": [
   {
-   "title": "Nvidia CEO Jensen Huang testifies in public Senate hearing over suspected Chinese spy and more top headlines",
-   "link": "https://www.foxnews.com/us/nvidia-ceo-jensen-huang-testifies-public-senate-hearing-over-suspected-chinese-spy-more-top-headlines",
+   "title": "John Bolton sentenced to six months in prison for mishandling classified information",
+   "link": "https://www.theguardian.com/us-news/2026/dec/04/john-bolton-sentence",
    "tags": [
+    "Criminal Justice & Policing",
     "Congress & Legislation",
-    "Supreme Court & Constitutional Law",
-    "China & U.S.-China Relations",
-    "Russia & Ukraine"
+    "Russia & Ukraine",
+    "Creative Writing & Literature"
    ],
    "sources": [
     "BBC",
     "Fox News",
+    "The Guardian",
     "The New York Times"
    ],
-   "source_count": 3,
+   "source_count": 4,
    "experts": [
     {
-     "name": "Luo, Liang",
-     "title": "Chair",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": "lluo5@gmu.edu",
-     "profile_url": "https://mcl.gmu.edu/people/lluo5",
-     "match_percentage": 51
-    },
-    {
-     "name": "Chang, Michael G.",
-     "title": "Associate Professor",
-     "college": "Humanities & Social Sciences",
-     "credentials": "AB, PhD",
-     "tier": "Primary",
-     "email": "mchang5@gmu.edu",
-     "profile_url": "https://historyarthistory.gmu.edu/people/mchang5",
-     "match_percentage": 43
-    },
-    {
-     "name": "Genetin-Pilawa, C. Joseph",
-     "title": "Associate Professor of History",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": "cgenetin@gmu.edu",
-     "profile_url": "https://historyarthistory.gmu.edu/people/cgenetin",
-     "match_percentage": 43
-    },
-    {
-     "name": "Lucia Liu, Huwy-min",
-     "title": "Associate Professor",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MA, PhD",
+     "name": "Shelley, Louise I.",
+     "title": "Distinguished University Professor Emerita, and Omer L. and Nancy Hirst Chair Emerita",
+     "college": "Policy & Gov",
+     "credentials": null,
      "tier": "Primary",
      "email": null,
-     "profile_url": "https://soan.gmu.edu/people/hliu27",
-     "match_percentage": 43
+     "profile_url": null,
+     "match_percentage": 44
     },
     {
-     "name": "Mullen, Lincoln",
-     "title": "Director",
+     "name": "Son, Byunghwan",
+     "title": "Associate Professor",
      "college": "Humanities & Social Sciences",
      "credentials": "BA, MA, PhD",
      "tier": "Primary",
-     "email": "lmullen@gmu.edu",
-     "profile_url": "https://historyarthistory.gmu.edu/people/lmullen",
-     "match_percentage": 43
+     "email": "bson3@gmu.edu",
+     "profile_url": "https://globalaffairs.gmu.edu/people/bson3",
+     "match_percentage": 39
+    },
+    {
+     "name": "Amireh, Amal",
+     "title": "Associate Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "aamireh@gmu.edu",
+     "profile_url": "https://english.gmu.edu/people/aamireh",
+     "match_percentage": 30
+    },
+    {
+     "name": "Arthurs, Alexia",
+     "title": "Assistant Professor of English",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MFA",
+     "tier": "Primary",
+     "email": "aarthurs@gmu.edu",
+     "profile_url": "https://english.gmu.edu/people/aarthurs",
+     "match_percentage": 30
+    },
+    {
+     "name": "Azar, Tawnya",
+     "title": "Term Associate Professor of English",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "tazar4@gmu.edu",
+     "profile_url": "https://english.gmu.edu/people/tazar4",
+     "match_percentage": 30
     }
    ],
    "category": "Politics & Government"
   },
   {
-   "title": "UK minister says \u2018nobody is underestimating\u2019 cyber threat after US tech giants urge switch to advanced encryption \u2013 business live",
-   "link": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
+   "title": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick",
    "tags": [
-    "State & Local Government",
-    "Small Business & Entrepreneurship",
-    "Cybersecurity & National Security",
-    "Artificial Intelligence Policy & Ethics"
+    "Congress & Legislation",
+    "Presidency & Executive Branch",
+    "Consumer Finance & Banking",
+    "China & U.S.-China Relations"
    ],
    "sources": [
     "Ars Technica",
+    "BBC",
+    "Fox News",
+    "NPR",
     "The Guardian",
     "The New York Times"
    ],
-   "source_count": 3,
+   "source_count": 6,
    "experts": [
     {
-     "name": "Ozeren, Suleyman",
-     "title": "Adjunct Faculty",
-     "college": "Policy & Gov",
-     "credentials": null,
+     "name": "Buckley, Francis",
+     "title": "George Mason University Foundation Professor of Law",
+     "college": "Law",
+     "credentials": "BA, LLB, LLM",
      "tier": "Primary",
-     "email": "sozeren@gmu.edu",
-     "profile_url": "https://schar.gmu.edu/profiles/sozeren",
-     "match_percentage": 51
-    },
-    {
-     "name": "Wijesekera, Duminda",
-     "title": "Professor",
-     "college": "Engineering & Computing",
-     "credentials": "BSc, MS, PhD",
-     "tier": "Primary",
-     "email": "dwijesek@gmu.edu",
-     "profile_url": "https://cec.gmu.edu/profiles/dwijesek",
-     "match_percentage": 43
+     "email": "fbuckley@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/buckley_francis",
+     "match_percentage": 42
     },
     {
      "name": "Jaffer, Jamil",
@@ -116,135 +110,7 @@
      "tier": "Primary",
      "email": "jjaffer@gmu.edu",
      "profile_url": "https://law.gmu.edu/directory/profiles/jaffer_jamil_n",
-     "match_percentage": 43
-    },
-    {
-     "name": "Kugler, Maurice D.",
-     "title": "Professor of Public Policy",
-     "college": "Policy & Gov",
-     "credentials": "BS, MS, PhD",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": "https://schar.gmu.edu/profiles/mkugler",
-     "match_percentage": 43
-    },
-    {
-     "name": "Greenwood, Brad",
-     "title": "Professor of Information Systems and Operations Management",
-     "college": "Business",
-     "credentials": "BS, MBA, PhD",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": null,
-     "match_percentage": 42
-    }
-   ],
-   "category": "Politics & Government"
-  },
-  {
-   "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
-   "link": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
-   "tags": [
-    "Public Health & Pandemic Preparedness",
-    "Nutrition & Obesity",
-    "Presidency & Executive Branch",
-    "Labor Market & Employment"
-   ],
-   "sources": [
-    "NPR",
-    "The Guardian",
-    "The New York Times"
-   ],
-   "source_count": 3,
-   "experts": [
-    {
-     "name": "Roess, Amira",
-     "title": "Professor",
-     "college": "Public Health",
-     "credentials": "PhD, MPH",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": "https://publichealth.gmu.edu/profiles/aroess",
-     "match_percentage": 52
-    },
-    {
-     "name": "Xue, Hong",
-     "title": "Associate Professor",
-     "college": "Public Health",
-     "credentials": "PhD",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": "https://publichealth.gmu.edu/profiles/hxue",
-     "match_percentage": 48
-    },
-    {
-     "name": "Kubik, Martha (Marti) Y.",
-     "title": "Professor",
-     "college": "Public Health",
-     "credentials": "PhD, RN, FAAN",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": "https://publichealth.gmu.edu/profiles/mkubik",
-     "match_percentage": 48
-    },
-    {
-     "name": "Binks, Martin",
-     "title": "Chair / Professor",
-     "college": "Public Health",
-     "credentials": "PhD, MBA",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": "https://publichealth.gmu.edu/profiles/mbinks",
-     "match_percentage": 48
-    },
-    {
-     "name": "Miner, Allison",
-     "title": "Assistant Professor",
-     "college": "Public Health",
-     "credentials": "EdD, MS, RDN",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": "https://publichealth.gmu.edu/profiles/aminer",
-     "match_percentage": 48
-    }
-   ],
-   "category": "Health & Science"
-  },
-  {
-   "title": "Nvidia CEO Jensen Huang to testify publicly at Senate committee over affair with alleged Chinese spy - US politics live",
-   "link": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
-   "tags": [
-    "Congress & Legislation",
-    "Consumer Finance & Banking",
-    "China & U.S.-China Relations",
-    "Semiconductors & Computing Hardware"
-   ],
-   "sources": [
-    "Fox News",
-    "The Guardian",
-    "The New York Times"
-   ],
-   "source_count": 3,
-   "experts": [
-    {
-     "name": "Zhang, Ketian",
-     "title": "Associate Professor",
-     "college": "Policy & Gov",
-     "credentials": "BA, PhD",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": "https://schar.gmu.edu/profiles/kzhang20",
-     "match_percentage": 51
-    },
-    {
-     "name": "Sun, Lin",
-     "title": "Assistant Professor of Finance",
-     "college": "Business",
-     "credentials": "BBA, MSc, PhD",
-     "tier": "Primary",
-     "email": "lsun6@gmu.edu",
-     "profile_url": "https://business.gmu.edu/profiles/lsun6",
-     "match_percentage": 42
+     "match_percentage": 41
     },
     {
      "name": "Pilloff, Steven",
@@ -257,13 +123,13 @@
      "match_percentage": 34
     },
     {
-     "name": "Jiang, Weiwen",
-     "title": "Assistant Professor",
-     "college": "Engineering & Computing",
-     "credentials": "PhD",
+     "name": "Lucia Liu, Huwy-min",
+     "title": "Associate Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
      "tier": "Primary",
-     "email": "wjiang8@gmu.edu",
-     "profile_url": "https://cec.gmu.edu/profiles/wjiang8",
+     "email": null,
+     "profile_url": "https://soan.gmu.edu/people/hliu27",
      "match_percentage": 34
     },
     {
@@ -274,6 +140,75 @@
      "tier": "Primary",
      "email": "lluo5@gmu.edu",
      "profile_url": "https://mcl.gmu.edu/people/lluo5",
+     "match_percentage": 34
+    }
+   ],
+   "category": "Politics & Government"
+  },
+  {
+   "title": "Chinese Princeton student ordered to be released from ICE detention facility",
+   "link": "https://www.theguardian.com/education/2026/dec/04/chinese-princeton-student-ice-release",
+   "tags": [
+    "Immigration Law & Policy",
+    "China & U.S.-China Relations",
+    "Immigration & Demographics",
+    "Neuroscience & Brain Research"
+   ],
+   "sources": [
+    "NPR",
+    "The Guardian",
+    "The New York Times"
+   ],
+   "source_count": 3,
+   "experts": [
+    {
+     "name": "Peixoto, Nathalia",
+     "title": "Associate Professor",
+     "college": "Engineering & Computing",
+     "credentials": "BS, MS, DSc",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": null,
+     "match_percentage": 42
+    },
+    {
+     "name": "Balakian, Sophia",
+     "title": "Assistant Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, PhD",
+     "tier": "Primary",
+     "email": "sbalakia@gmu.edu",
+     "profile_url": "https://integrative.gmu.edu/people/sbalakia",
+     "match_percentage": 41
+    },
+    {
+     "name": "Lattanzi Shutika, Debra L.",
+     "title": "Associate Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BSN, MA, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://english.gmu.edu/people/dshutika",
+     "match_percentage": 34
+    },
+    {
+     "name": "Lucia Liu, Huwy-min",
+     "title": "Associate Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://soan.gmu.edu/people/hliu27",
+     "match_percentage": 34
+    },
+    {
+     "name": "Winsler, Adam",
+     "title": "Professor of Psychology",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, PhD",
+     "tier": "Primary",
+     "email": "awinsler@gmu.edu",
+     "profile_url": "https://psychology.gmu.edu/people/awinsler",
      "match_percentage": 34
     }
    ],
