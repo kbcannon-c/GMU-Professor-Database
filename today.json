@@ -1,19 +1,18 @@
 {
- "generated_at": "2026-12-05T19:06:51.853030+00:00",
- "headline_count": 5,
- "summary": "5 stories today, led by coverage of Foreign Policy & Security and Politics & Government.",
+ "generated_at": "2026-12-06T19:03:31.221510+00:00",
+ "headline_count": 2,
+ "summary": "2 stories today, led by coverage of Social Issues & Culture and Politics & Government.",
  "items": [
   {
-   "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
-   "link": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
+   "title": "America\u2019s execution by firing squad reveals a nation high on bloodlust | Francine Prose",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/06/americas-execution-by-firing-squad-reveals-a-nation-high-on-bloodlust",
    "tags": [
-    "Congress & Legislation",
-    "Presidency & Executive Branch",
-    "Defense & Military Policy",
-    "Social Media & Disinformation"
+    "Religion & Society",
+    "Terrorism & Counterterrorism",
+    "Defense & Military Policy"
    ],
    "sources": [
-    "NPR",
+    "BBC",
     "The Guardian",
     "The New York Times"
    ],
@@ -27,273 +26,8 @@
      "tier": "Primary",
      "email": "jjaffer@gmu.edu",
      "profile_url": "https://law.gmu.edu/directory/profiles/jaffer_jamil_n",
-     "match_percentage": 41
-    },
-    {
-     "name": "Peterson, Matthew S.",
-     "title": "Professor, Cognitive and Behavioral Neuroscience and Human Factors/Applied Cognition",
-     "college": "Humanities & Social Sciences",
-     "credentials": "PhD",
-     "tier": "Primary",
-     "email": "mpeters2@gmu.edu",
-     "profile_url": "https://psychology.gmu.edu/people/mpeters2",
-     "match_percentage": 37
-    },
-    {
-     "name": "Krauss, Michael I.",
-     "title": "Professor Emeritus of Law",
-     "college": "Law",
-     "credentials": "BA, LLM, LLB",
-     "tier": "Primary",
-     "email": "mkrauss@gmu.edu",
-     "profile_url": "https://law.gmu.edu/directory/profiles/krauss_michael",
-     "match_percentage": 37
-    },
-    {
-     "name": "Rouge (Shedd), Juliette",
-     "title": "Adjunct Faculty, Carter School",
-     "college": "Peace & Conflict",
-     "credentials": null,
-     "tier": "Primary",
-     "email": "jrouge@gmu.edu",
-     "profile_url": "https://carterschool.gmu.edu/profiles/jrouge",
-     "match_percentage": 37
-    },
-    {
-     "name": "Hayden, Michael V.",
-     "title": "Distinguished Visiting Professor",
-     "college": "Policy & Gov",
-     "credentials": "BA, MA",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": "https://schar.gmu.edu/profiles/mhayden4",
-     "match_percentage": 37
-    }
-   ],
-   "category": "Politics & Government"
-  },
-  {
-   "title": "Prison beckons for John Bolton, hawk\u2019s hawk whose dalliance with Trump turned sour",
-   "link": "https://www.theguardian.com/us-news/2026/dec/05/john-bolton-trump-adviser-prison",
-   "tags": [
-    "Russia & Ukraine",
-    "Elections & Voting",
-    "Criminal Justice & Policing",
-    "Alliances & Multilateralism"
-   ],
-   "sources": [
-    "BBC",
-    "The Guardian",
-    "The New York Times"
-   ],
-   "source_count": 3,
-   "experts": [
-    {
-     "name": "Shelley, Louise I.",
-     "title": "Distinguished University Professor Emerita, and Omer L. and Nancy Hirst Chair Emerita",
-     "college": "Policy & Gov",
-     "credentials": null,
-     "tier": "Primary",
-     "email": null,
-     "profile_url": null,
-     "match_percentage": 48
-    },
-    {
-     "name": "Rozell, Mark",
-     "title": "Dean and Professor of Public Policy; Ruth D. Hazel and John T. Hazel",
-     "college": "Policy & Gov",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": "https://schar.gmu.edu/profiles/mrozell",
-     "match_percentage": 46
-    },
-    {
-     "name": "Hurley, Jessica",
-     "title": "Associate Professor of English",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": "jhurle@gmu.edu",
-     "profile_url": "https://english.gmu.edu/people/jhurle",
-     "match_percentage": 37
-    },
-    {
-     "name": "Martinelli, Cesar",
-     "title": "Professor",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MS, PhD",
-     "tier": "Primary",
-     "email": "cmarti33@gmu.edu",
-     "profile_url": "https://economics.gmu.edu/people/cmarti33",
-     "match_percentage": 37
-    },
-    {
-     "name": "Son, Byunghwan",
-     "title": "Associate Professor",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": "bson3@gmu.edu",
-     "profile_url": "https://globalaffairs.gmu.edu/people/bson3",
-     "match_percentage": 37
-    }
-   ],
-   "category": "Foreign Policy & Security"
-  },
-  {
-   "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
-   "link": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
-   "tags": [
-    "Presidency & Executive Branch",
-    "Healthcare Policy & Insurance",
-    "Congress & Legislation",
-    "Film"
-   ],
-   "sources": [
-    "BBC",
-    "NPR",
-    "The New York Times"
-   ],
-   "source_count": 3,
-   "experts": [
-    {
-     "name": "Greenwood, Brad",
-     "title": "Professor of Information Systems and Operations Management",
-     "college": "Business",
-     "credentials": "BS, MBA, PhD",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": null,
-     "match_percentage": 39
-    },
-    {
-     "name": "Genetin-Pilawa, C. Joseph",
-     "title": "Associate Professor of History",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": "cgenetin@gmu.edu",
-     "profile_url": "https://historyarthistory.gmu.edu/people/cgenetin",
-     "match_percentage": 39
-    },
-    {
-     "name": "Eckenwiler, Lisa A.",
-     "title": "Professor and Chair",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, PhD",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": "https://philosophy.gmu.edu/people/leckenwi",
-     "match_percentage": 30
-    },
-    {
-     "name": "Greenberg, Nathaniel",
-     "title": "Associate Professor of Arabic",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": "ngreenbe@gmu.edu",
-     "profile_url": "https://mcl.gmu.edu/people/ngreenbe",
-     "match_percentage": 30
-    },
-    {
-     "name": "Mullen, Lincoln",
-     "title": "Director",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": "lmullen@gmu.edu",
-     "profile_url": "https://historyarthistory.gmu.edu/people/lmullen",
-     "match_percentage": 30
-    }
-   ],
-   "category": "Politics & Government"
-  },
-  {
-   "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-   "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "China & U.S.-China Relations",
-    "Defense & Military Policy",
-    "Artificial Intelligence Policy & Ethics"
-   ],
-   "sources": [
-    "Ars Technica",
-    "BBC",
-    "NPR",
-    "The Guardian",
-    "The New York Times"
-   ],
-   "source_count": 5,
-   "experts": [
-    {
-     "name": "Kirkpatrick, Jesse",
-     "title": "Research Associate Professor, Philosophy",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BS, PhD",
-     "tier": "Primary",
-     "email": "jkirkpat@gmu.edu",
-     "profile_url": "https://philosophy.gmu.edu/people/jkirkpat",
      "match_percentage": 52
     },
-    {
-     "name": "Jaffer, Jamil",
-     "title": "Assistant Professor of Law; Founder and Executive Director",
-     "college": "Law",
-     "credentials": "BA, JD, MA",
-     "tier": "Primary",
-     "email": "jjaffer@gmu.edu",
-     "profile_url": "https://law.gmu.edu/directory/profiles/jaffer_jamil_n",
-     "match_percentage": 48
-    },
-    {
-     "name": "Zhang, Ketian",
-     "title": "Associate Professor",
-     "college": "Policy & Gov",
-     "credentials": "BA, PhD",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": "https://schar.gmu.edu/profiles/kzhang20",
-     "match_percentage": 48
-    },
-    {
-     "name": "Nelson, Jill Karen",
-     "title": "Associate Dean",
-     "college": "Engineering & Computing",
-     "credentials": "BS, MS, PhD",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": "https://cec.gmu.edu/profiles/jnelson",
-     "match_percentage": 43
-    },
-    {
-     "name": "Boicu, Mihai",
-     "title": "Associate Professor / Tenured",
-     "college": "Engineering & Computing",
-     "credentials": "PhD",
-     "tier": "Primary",
-     "email": "mboicu@gmu.edu",
-     "profile_url": "https://cec.gmu.edu/profiles/mboicu",
-     "match_percentage": 43
-    }
-   ],
-   "category": "Foreign Policy & Security"
-  },
-  {
-   "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
-   "link": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
-   "tags": [
-    "Terrorism & Counterterrorism",
-    "Global Conflict Resolution & Peacebuilding"
-   ],
-   "sources": [
-    "BBC",
-    "The Guardian",
-    "The New York Times"
-   ],
-   "source_count": 3,
-   "experts": [
     {
      "name": "Hirsch, Susan F.",
      "title": "Professor Emerita of Conflict Resolution and Anthropology, Carter School",
@@ -302,50 +36,107 @@
      "tier": "Primary",
      "email": "shirsch4@gmu.edu",
      "profile_url": "https://carterschool.gmu.edu/profiles/shirsch4",
-     "match_percentage": 82
+     "match_percentage": 52
     },
     {
-     "name": "Dwyer, Leslie K.",
+     "name": "Lair, Meredith H.",
      "title": "Associate Professor",
-     "college": "Peace & Conflict",
-     "credentials": "BA, MA, PhD",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, PhD",
      "tier": "Primary",
-     "email": "ldwyer2@gmu.edu",
-     "profile_url": "https://carterschool.gmu.edu/profiles/ldwyer2",
-     "match_percentage": 68
+     "email": "mlair@gmu.edu",
+     "profile_url": "https://historyarthistory.gmu.edu/people/mlair",
+     "match_percentage": 48
     },
     {
-     "name": "Avruch, Kevin",
-     "title": "Professor Emeritus of Anthropology and Henry Hart Rice Professor of Conflict Resolution Emeritus",
-     "college": "Peace & Conflict",
-     "credentials": null,
+     "name": "Laipson, Ellen",
+     "title": "Term Professor and Director",
+     "college": "Policy & Gov",
+     "credentials": "BA, MA",
      "tier": "Primary",
-     "email": "kavruch@gmu.edu",
-     "profile_url": "https://carterschool.gmu.edu/profiles/kavruch-0",
-     "match_percentage": 68
+     "email": null,
+     "profile_url": "https://schar.gmu.edu/profiles/elaipson",
+     "match_percentage": 43
     },
     {
-     "name": "Romano, Arthur",
-     "title": "Associate Professor of Conflict Analysis and Resolution",
-     "college": "Peace & Conflict",
-     "credentials": "BA, MA, PhD",
+     "name": "Nowzari, Cameron",
+     "title": "Associate Professor",
+     "college": "Engineering & Computing",
+     "credentials": "BS, MS, PhD",
      "tier": "Primary",
-     "email": "aromano7@gmu.edu",
-     "profile_url": "https://carterschool.gmu.edu/profiles/aromano7",
-     "match_percentage": 59
-    },
-    {
-     "name": "Cheldelin, Sandra",
-     "title": "Professor Emerita of Conflict Resolution, Carter School",
-     "college": "Peace & Conflict",
-     "credentials": null,
-     "tier": "Primary",
-     "email": "scheldel@gmu.edu",
-     "profile_url": "https://carterschool.gmu.edu/profiles/scheldel",
-     "match_percentage": 59
+     "email": "cnowzari@gmu.edu",
+     "profile_url": "https://cec.gmu.edu/profiles/cnowzari",
+     "match_percentage": 39
     }
    ],
-   "category": "Foreign Policy & Security"
+   "category": "Social Issues & Culture"
+  },
+  {
+   "title": "Chuck Schumer, Senate Democratic Leader, Will Retire in 2028, Ending a Nearly Half-Century Run",
+   "link": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html",
+   "tags": [
+    "Congress & Legislation"
+   ],
+   "sources": [
+    "Fox News",
+    "NPR",
+    "The Guardian",
+    "The New York Times"
+   ],
+   "source_count": 4,
+   "experts": [
+    {
+     "name": "Jaffer, Jamil",
+     "title": "Assistant Professor of Law; Founder and Executive Director",
+     "college": "Law",
+     "credentials": "BA, JD, MA",
+     "tier": "Primary",
+     "email": "jjaffer@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/jaffer_jamil_n",
+     "match_percentage": 65
+    },
+    {
+     "name": "Mink, Phillip",
+     "title": "Instructional Assistant Professor of Business Foundations",
+     "college": "Business",
+     "credentials": "BA, JD",
+     "tier": "Secondary",
+     "email": "pmink@gmu.edu",
+     "profile_url": "https://business.gmu.edu/profiles/pmink-sbus",
+     "match_percentage": 65
+    },
+    {
+     "name": "Davis, Doris Bitler",
+     "title": "Associate Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
+     "tier": "Secondary",
+     "email": null,
+     "profile_url": "https://psychology.gmu.edu/people/dbitler",
+     "match_percentage": 65
+    },
+    {
+     "name": "Mandaville, Peter",
+     "title": "Professor of International Affairs",
+     "college": "Humanities & Social Sciences",
+     "credentials": "Professor of International Affairs",
+     "tier": "Secondary",
+     "email": "pmandavi@gmu.edu",
+     "profile_url": "https://globalaffairs.gmu.edu/people/pmandavi",
+     "match_percentage": 65
+    },
+    {
+     "name": "Regan, Priscilla M.",
+     "title": "Professor, Public and International Affairs",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, PhD",
+     "tier": "Secondary",
+     "email": "pregan@gmu.edu",
+     "profile_url": "https://wmst.gmu.edu/people/pregan",
+     "match_percentage": 65
+    }
+   ],
+   "category": "Politics & Government"
   }
  ]
 }
