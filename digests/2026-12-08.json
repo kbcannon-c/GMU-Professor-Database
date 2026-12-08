@@ -1,0 +1,143 @@
+{
+ "generated_at": "2026-12-08T00:20:04.631806+00:00",
+ "headline_count": 2,
+ "summary": "2 stories today, led by coverage of Politics & Government and Economy & Business.",
+ "items": [
+  {
+   "title": "Trump administration plans to use $300m TikTok settlement to fund DC arch",
+   "link": "https://www.theguardian.com/us-news/2026/dec/07/trump-administration-tiktok-settlement-dc-arch",
+   "tags": [
+    "Presidency & Executive Branch",
+    "History & Historical Scholarship",
+    "Congress & Legislation",
+    "Social Media & Disinformation"
+   ],
+   "sources": [
+    "BBC",
+    "The Guardian",
+    "The New York Times"
+   ],
+   "source_count": 3,
+   "experts": [
+    {
+     "name": "Jaffer, Jamil",
+     "title": "Assistant Professor of Law; Founder and Executive Director",
+     "college": "Law",
+     "credentials": "BA, JD, MA",
+     "tier": "Primary",
+     "email": "jjaffer@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/jaffer_jamil_n",
+     "match_percentage": 52
+    },
+    {
+     "name": "Powers, Samantha",
+     "title": "Assistant Professor of Recreation Management",
+     "college": "Ed & Human Development",
+     "credentials": "PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": null,
+     "match_percentage": 48
+    },
+    {
+     "name": "Genetin-Pilawa, C. Joseph",
+     "title": "Associate Professor of History",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "cgenetin@gmu.edu",
+     "profile_url": "https://historyarthistory.gmu.edu/people/cgenetin",
+     "match_percentage": 48
+    },
+    {
+     "name": "Manuel-Scott, Wendi N.",
+     "title": "Professor, Integrative Studies and History",
+     "college": "Humanities & Social Sciences",
+     "credentials": "PhD",
+     "tier": "Primary",
+     "email": "wmanuels@gmu.edu",
+     "profile_url": "https://aaas.gmu.edu/people/wmanuels",
+     "match_percentage": 48
+    },
+    {
+     "name": "Karmegam, Sabari Rajan",
+     "title": "Assistant Professor of Information Systems and Operations Management. BE 2002",
+     "college": "Business",
+     "credentials": "MBA, PhD",
+     "tier": "Primary",
+     "email": "skarmega@gmu.edu",
+     "profile_url": "https://business.gmu.edu/profiles/skarmega",
+     "match_percentage": 39
+    }
+   ],
+   "category": "Politics & Government"
+  },
+  {
+   "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
+   "link": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
+   "tags": [
+    "Antitrust & Corporate Law",
+    "Artificial Intelligence Policy & Ethics"
+   ],
+   "sources": [
+    "Ars Technica",
+    "NPR",
+    "The New York Times"
+   ],
+   "source_count": 3,
+   "experts": [
+    {
+     "name": "Xu, Jie",
+     "title": "Professor",
+     "college": "Engineering & Computing",
+     "credentials": "BS, MS, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": null,
+     "match_percentage": 50
+    },
+    {
+     "name": "Cummings, Missy",
+     "title": "Professor",
+     "college": "Engineering & Computing",
+     "credentials": "BS, MS, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": null,
+     "match_percentage": 41
+    },
+    {
+     "name": "Cao, Yi",
+     "title": "Assistant Professor of Accounting. BMgt 2007",
+     "college": "Business",
+     "credentials": "MS, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": null,
+     "match_percentage": 32
+    },
+    {
+     "name": "Chen, Long",
+     "title": "Associate Professor of Accounting",
+     "college": "Business",
+     "credentials": "BS, MS, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": null,
+     "match_percentage": 32
+    },
+    {
+     "name": "Horstmeyer, Derek",
+     "title": "Instructional Professor of Finance",
+     "college": "Business",
+     "credentials": "BS, MS, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": null,
+     "match_percentage": 32
+    }
+   ],
+   "category": "Economy & Business"
+  }
+ ]
+}

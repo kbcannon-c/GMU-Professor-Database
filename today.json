@@ -1,15 +1,16 @@
 {
- "generated_at": "2026-12-06T19:03:31.221510+00:00",
+ "generated_at": "2026-12-08T00:20:04.631806+00:00",
  "headline_count": 2,
- "summary": "2 stories today, led by coverage of Social Issues & Culture and Politics & Government.",
+ "summary": "2 stories today, led by coverage of Politics & Government and Economy & Business.",
  "items": [
   {
-   "title": "America\u2019s execution by firing squad reveals a nation high on bloodlust | Francine Prose",
-   "link": "https://www.theguardian.com/commentisfree/2026/dec/06/americas-execution-by-firing-squad-reveals-a-nation-high-on-bloodlust",
+   "title": "Trump administration plans to use $300m TikTok settlement to fund DC arch",
+   "link": "https://www.theguardian.com/us-news/2026/dec/07/trump-administration-tiktok-settlement-dc-arch",
    "tags": [
-    "Religion & Society",
-    "Terrorism & Counterterrorism",
-    "Defense & Military Policy"
+    "Presidency & Executive Branch",
+    "History & Historical Scholarship",
+    "Congress & Legislation",
+    "Social Media & Disinformation"
    ],
    "sources": [
     "BBC",
@@ -29,114 +30,114 @@
      "match_percentage": 52
     },
     {
-     "name": "Hirsch, Susan F.",
-     "title": "Professor Emerita of Conflict Resolution and Anthropology, Carter School",
-     "college": "Peace & Conflict",
-     "credentials": null,
+     "name": "Powers, Samantha",
+     "title": "Assistant Professor of Recreation Management",
+     "college": "Ed & Human Development",
+     "credentials": "PhD",
      "tier": "Primary",
-     "email": "shirsch4@gmu.edu",
-     "profile_url": "https://carterschool.gmu.edu/profiles/shirsch4",
-     "match_percentage": 52
-    },
-    {
-     "name": "Lair, Meredith H.",
-     "title": "Associate Professor",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, PhD",
-     "tier": "Primary",
-     "email": "mlair@gmu.edu",
-     "profile_url": "https://historyarthistory.gmu.edu/people/mlair",
+     "email": null,
+     "profile_url": null,
      "match_percentage": 48
     },
     {
-     "name": "Laipson, Ellen",
-     "title": "Term Professor and Director",
-     "college": "Policy & Gov",
-     "credentials": "BA, MA",
+     "name": "Genetin-Pilawa, C. Joseph",
+     "title": "Associate Professor of History",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
      "tier": "Primary",
-     "email": null,
-     "profile_url": "https://schar.gmu.edu/profiles/elaipson",
-     "match_percentage": 43
+     "email": "cgenetin@gmu.edu",
+     "profile_url": "https://historyarthistory.gmu.edu/people/cgenetin",
+     "match_percentage": 48
     },
     {
-     "name": "Nowzari, Cameron",
-     "title": "Associate Professor",
-     "college": "Engineering & Computing",
-     "credentials": "BS, MS, PhD",
+     "name": "Manuel-Scott, Wendi N.",
+     "title": "Professor, Integrative Studies and History",
+     "college": "Humanities & Social Sciences",
+     "credentials": "PhD",
      "tier": "Primary",
-     "email": "cnowzari@gmu.edu",
-     "profile_url": "https://cec.gmu.edu/profiles/cnowzari",
+     "email": "wmanuels@gmu.edu",
+     "profile_url": "https://aaas.gmu.edu/people/wmanuels",
+     "match_percentage": 48
+    },
+    {
+     "name": "Karmegam, Sabari Rajan",
+     "title": "Assistant Professor of Information Systems and Operations Management. BE 2002",
+     "college": "Business",
+     "credentials": "MBA, PhD",
+     "tier": "Primary",
+     "email": "skarmega@gmu.edu",
+     "profile_url": "https://business.gmu.edu/profiles/skarmega",
      "match_percentage": 39
     }
    ],
-   "category": "Social Issues & Culture"
+   "category": "Politics & Government"
   },
   {
-   "title": "Chuck Schumer, Senate Democratic Leader, Will Retire in 2028, Ending a Nearly Half-Century Run",
-   "link": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html",
+   "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
+   "link": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
    "tags": [
-    "Congress & Legislation"
+    "Antitrust & Corporate Law",
+    "Artificial Intelligence Policy & Ethics"
    ],
    "sources": [
-    "Fox News",
+    "Ars Technica",
     "NPR",
-    "The Guardian",
     "The New York Times"
    ],
-   "source_count": 4,
+   "source_count": 3,
    "experts": [
     {
-     "name": "Jaffer, Jamil",
-     "title": "Assistant Professor of Law; Founder and Executive Director",
-     "college": "Law",
-     "credentials": "BA, JD, MA",
+     "name": "Xu, Jie",
+     "title": "Professor",
+     "college": "Engineering & Computing",
+     "credentials": "BS, MS, PhD",
      "tier": "Primary",
-     "email": "jjaffer@gmu.edu",
-     "profile_url": "https://law.gmu.edu/directory/profiles/jaffer_jamil_n",
-     "match_percentage": 65
-    },
-    {
-     "name": "Mink, Phillip",
-     "title": "Instructional Assistant Professor of Business Foundations",
-     "college": "Business",
-     "credentials": "BA, JD",
-     "tier": "Secondary",
-     "email": "pmink@gmu.edu",
-     "profile_url": "https://business.gmu.edu/profiles/pmink-sbus",
-     "match_percentage": 65
-    },
-    {
-     "name": "Davis, Doris Bitler",
-     "title": "Associate Professor",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MA, PhD",
-     "tier": "Secondary",
      "email": null,
-     "profile_url": "https://psychology.gmu.edu/people/dbitler",
-     "match_percentage": 65
+     "profile_url": null,
+     "match_percentage": 50
     },
     {
-     "name": "Mandaville, Peter",
-     "title": "Professor of International Affairs",
-     "college": "Humanities & Social Sciences",
-     "credentials": "Professor of International Affairs",
-     "tier": "Secondary",
-     "email": "pmandavi@gmu.edu",
-     "profile_url": "https://globalaffairs.gmu.edu/people/pmandavi",
-     "match_percentage": 65
+     "name": "Cummings, Missy",
+     "title": "Professor",
+     "college": "Engineering & Computing",
+     "credentials": "BS, MS, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": null,
+     "match_percentage": 41
     },
     {
-     "name": "Regan, Priscilla M.",
-     "title": "Professor, Public and International Affairs",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, PhD",
-     "tier": "Secondary",
-     "email": "pregan@gmu.edu",
-     "profile_url": "https://wmst.gmu.edu/people/pregan",
-     "match_percentage": 65
+     "name": "Cao, Yi",
+     "title": "Assistant Professor of Accounting. BMgt 2007",
+     "college": "Business",
+     "credentials": "MS, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": null,
+     "match_percentage": 32
+    },
+    {
+     "name": "Chen, Long",
+     "title": "Associate Professor of Accounting",
+     "college": "Business",
+     "credentials": "BS, MS, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": null,
+     "match_percentage": 32
+    },
+    {
+     "name": "Horstmeyer, Derek",
+     "title": "Instructional Professor of Finance",
+     "college": "Business",
+     "credentials": "BS, MS, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": null,
+     "match_percentage": 32
     }
    ],
-   "category": "Politics & Government"
+   "category": "Economy & Business"
   }
  ]
 }
