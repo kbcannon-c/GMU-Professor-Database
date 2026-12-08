@@ -1,14 +1,150 @@
 {
- "generated_at": "2026-12-08T00:20:04.631806+00:00",
- "headline_count": 2,
- "summary": "2 stories today, led by coverage of Politics & Government and Economy & Business.",
+ "generated_at": "2026-12-08T22:13:17.737031+00:00",
+ "headline_count": 4,
+ "summary": "4 stories today, led by coverage of Politics & Government and Climate & Environment.",
  "items": [
   {
-   "title": "Trump administration plans to use $300m TikTok settlement to fund DC arch",
-   "link": "https://www.theguardian.com/us-news/2026/dec/07/trump-administration-tiktok-settlement-dc-arch",
+   "title": "Alexandria Ocasio-Cortez announces run for US Senate, ending presidential speculation for 2028",
+   "link": "https://www.theguardian.com/us-news/2026/dec/08/aoc-run-new-york-senate",
    "tags": [
-    "Presidency & Executive Branch",
-    "History & Historical Scholarship",
+    "Congress & Legislation",
+    "Elections & Voting",
+    "State & Local Government"
+   ],
+   "sources": [
+    "BBC",
+    "NPR",
+    "The Guardian",
+    "The New York Times"
+   ],
+   "source_count": 4,
+   "experts": [
+    {
+     "name": "Rozell, Mark",
+     "title": "Dean and Professor of Public Policy; Ruth D. Hazel and John T. Hazel",
+     "college": "Policy & Gov",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://schar.gmu.edu/profiles/mrozell",
+     "match_percentage": 78
+    },
+    {
+     "name": "Martinelli, Cesar",
+     "title": "Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MS, PhD",
+     "tier": "Primary",
+     "email": "cmarti33@gmu.edu",
+     "profile_url": "https://economics.gmu.edu/people/cmarti33",
+     "match_percentage": 48
+    },
+    {
+     "name": "Lyons, Terrence P.",
+     "title": "Professor of Conflict Analysis and Resolution",
+     "college": "Peace & Conflict",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "tlyons1@gmu.edu",
+     "profile_url": "https://carterschool.gmu.edu/profiles/tlyons1",
+     "match_percentage": 48
+    },
+    {
+     "name": "McAuliffe, Terence",
+     "title": "Distinguished Visiting Professor of Practice",
+     "college": "Policy & Gov",
+     "credentials": "BA, JD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://schar.gmu.edu/profiles/mcauliffe",
+     "match_percentage": 48
+    },
+    {
+     "name": "Dorpenyo, Isidore",
+     "title": "Associate Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MS, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": null,
+     "match_percentage": 39
+    }
+   ],
+   "category": "Politics & Government"
+  },
+  {
+   "title": "Supreme court justices appear split over Trump-backed push for voters to prove citizenship \u2013 as it happened",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/08/supreme-court-voting-rights-arizona-non-citizen-trump-latest",
+   "tags": [
+    "Elections & Voting",
+    "Supreme Court & Constitutional Law",
+    "Congress & Legislation"
+   ],
+   "sources": [
+    "Ars Technica",
+    "NPR",
+    "The Guardian",
+    "The New York Times"
+   ],
+   "source_count": 4,
+   "experts": [
+    {
+     "name": "Rozell, Mark",
+     "title": "Dean and Professor of Public Policy; Ruth D. Hazel and John T. Hazel",
+     "college": "Policy & Gov",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://schar.gmu.edu/profiles/mrozell",
+     "match_percentage": 57
+    },
+    {
+     "name": "Muhlhausen, David",
+     "title": "Adjunct Faculty; Research Fellow in Empirical Policy Analysis, The Heritage Foundation",
+     "college": "Policy & Gov",
+     "credentials": null,
+     "tier": "Primary",
+     "email": "dmuhlhau@gmu.edu",
+     "profile_url": "https://schar.gmu.edu/profiles/dmuhlhau",
+     "match_percentage": 57
+    },
+    {
+     "name": "Somin, Ilya",
+     "title": "Professor of Law, Antonin Scalia Law School; B. Kenneth Simon Chair in Constitutional Studies at the Cato Institute; University Affiliate, Schar School of Policy and Government",
+     "college": "Policy & Gov",
+     "credentials": null,
+     "tier": "Primary",
+     "email": "isomin@gmu.edu",
+     "profile_url": "https://schar.gmu.edu/profiles/isomin",
+     "match_percentage": 57
+    },
+    {
+     "name": "Dorpenyo, Isidore",
+     "title": "Associate Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MS, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": null,
+     "match_percentage": 48
+    },
+    {
+     "name": "Martinelli, Cesar",
+     "title": "Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MS, PhD",
+     "tier": "Primary",
+     "email": "cmarti33@gmu.edu",
+     "profile_url": "https://economics.gmu.edu/people/cmarti33",
+     "match_percentage": 48
+    }
+   ],
+   "category": "Politics & Government"
+  },
+  {
+   "title": "AOC Made Her High-Stakes Senate Decision After Sharing Her Musings on Social Media",
+   "link": "https://www.nytimes.com/2026/12/08/us/politics/alexandria-ocasio-cortez-senate-decision.html",
+   "tags": [
     "Congress & Legislation",
     "Social Media & Disinformation"
    ],
@@ -20,44 +156,34 @@
    "source_count": 3,
    "experts": [
     {
-     "name": "Jaffer, Jamil",
-     "title": "Assistant Professor of Law; Founder and Executive Director",
-     "college": "Law",
-     "credentials": "BA, JD, MA",
-     "tier": "Primary",
-     "email": "jjaffer@gmu.edu",
-     "profile_url": "https://law.gmu.edu/directory/profiles/jaffer_jamil_n",
-     "match_percentage": 52
-    },
-    {
-     "name": "Powers, Samantha",
-     "title": "Assistant Professor of Recreation Management",
-     "college": "Ed & Human Development",
-     "credentials": "PhD",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": null,
-     "match_percentage": 48
-    },
-    {
-     "name": "Genetin-Pilawa, C. Joseph",
-     "title": "Associate Professor of History",
+     "name": "Kim, Sojung",
+     "title": "Associate Professor",
      "college": "Humanities & Social Sciences",
      "credentials": "BA, MA, PhD",
      "tier": "Primary",
-     "email": "cgenetin@gmu.edu",
-     "profile_url": "https://historyarthistory.gmu.edu/people/cgenetin",
-     "match_percentage": 48
+     "email": null,
+     "profile_url": "https://communication.gmu.edu/people/skim205",
+     "match_percentage": 50
     },
     {
-     "name": "Manuel-Scott, Wendi N.",
-     "title": "Professor, Integrative Studies and History",
-     "college": "Humanities & Social Sciences",
-     "credentials": "PhD",
+     "name": "Rouge (Shedd), Juliette",
+     "title": "Adjunct Faculty, Carter School",
+     "college": "Peace & Conflict",
+     "credentials": null,
      "tier": "Primary",
-     "email": "wmanuels@gmu.edu",
-     "profile_url": "https://aaas.gmu.edu/people/wmanuels",
-     "match_percentage": 48
+     "email": "jrouge@gmu.edu",
+     "profile_url": "https://carterschool.gmu.edu/profiles/jrouge",
+     "match_percentage": 50
+    },
+    {
+     "name": "Greenberg, Nathaniel",
+     "title": "Associate Professor of Arabic",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "ngreenbe@gmu.edu",
+     "profile_url": "https://mcl.gmu.edu/people/ngreenbe",
+     "match_percentage": 41
     },
     {
      "name": "Karmegam, Sabari Rajan",
@@ -67,77 +193,86 @@
      "tier": "Primary",
      "email": "skarmega@gmu.edu",
      "profile_url": "https://business.gmu.edu/profiles/skarmega",
-     "match_percentage": 39
+     "match_percentage": 32
+    },
+    {
+     "name": "Plotnick, Jeremy",
+     "title": "Instructional Assistant Professor of Business Foundations",
+     "college": "Business",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "jplotnic@gmu.edu",
+     "profile_url": "https://business.gmu.edu/profiles/jplotnic",
+     "match_percentage": 32
     }
    ],
    "category": "Politics & Government"
   },
   {
-   "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
-   "link": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
+   "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
+   "link": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
    "tags": [
-    "Antitrust & Corporate Law",
-    "Artificial Intelligence Policy & Ethics"
+    "Climate Change & Policy"
    ],
    "sources": [
-    "Ars Technica",
     "NPR",
+    "The Guardian",
     "The New York Times"
    ],
    "source_count": 3,
    "experts": [
     {
-     "name": "Xu, Jie",
+     "name": "Moller Ferreira, Celso",
      "title": "Professor",
      "college": "Engineering & Computing",
-     "credentials": "BS, MS, PhD",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": null,
-     "match_percentage": 50
-    },
-    {
-     "name": "Cummings, Missy",
-     "title": "Professor",
-     "college": "Engineering & Computing",
-     "credentials": "BS, MS, PhD",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": null,
-     "match_percentage": 41
-    },
-    {
-     "name": "Cao, Yi",
-     "title": "Assistant Professor of Accounting. BMgt 2007",
-     "college": "Business",
      "credentials": "MS, PhD",
      "tier": "Primary",
      "email": null,
      "profile_url": null,
-     "match_percentage": 32
+     "match_percentage": 100
     },
     {
-     "name": "Chen, Long",
-     "title": "Associate Professor of Accounting",
-     "college": "Business",
+     "name": "Kotcher, John",
+     "title": "Research Associate Professor",
+     "college": "Humanities & Social Sciences",
      "credentials": "BS, MS, PhD",
      "tier": "Primary",
-     "email": null,
-     "profile_url": null,
-     "match_percentage": 32
+     "email": "jkotcher@gmu.edu",
+     "profile_url": "https://communication.gmu.edu/people/jkotcher",
+     "match_percentage": 100
     },
     {
-     "name": "Horstmeyer, Derek",
-     "title": "Instructional Professor of Finance",
-     "college": "Business",
+     "name": "Henneman, Lucas",
+     "title": "Assistant Professor",
+     "college": "Engineering & Computing",
      "credentials": "BS, MS, PhD",
      "tier": "Primary",
-     "email": null,
-     "profile_url": null,
-     "match_percentage": 32
+     "email": "lhennem@gmu.edu",
+     "profile_url": "https://cec.gmu.edu/profiles/lhennem",
+     "match_percentage": 91
+    },
+    {
+     "name": "Craig, Richard T.",
+     "title": "Associate Professor and",
+     "college": "Humanities & Social Sciences",
+     "credentials": "MA, BA, PhD",
+     "tier": "Primary",
+     "email": "rcraig@gmu.edu",
+     "profile_url": "https://communication.gmu.edu/people/rcraig",
+     "match_percentage": 91
+    },
+    {
+     "name": "Maibach, Edward Wile",
+     "title": "Distinguished University Professor (Emeritus)",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, PhD, MPH",
+     "tier": "Primary",
+     "email": "emaibach@gmu.edu",
+     "profile_url": "https://communication.gmu.edu/people/emaibach",
+     "match_percentage": 91
     }
    ],
-   "category": "Economy & Business"
+   "category": "Climate & Environment"
   }
  ]
 }
