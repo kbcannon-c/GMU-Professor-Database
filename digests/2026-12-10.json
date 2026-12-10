@@ -1,0 +1,188 @@
+{
+ "generated_at": "2026-12-10T01:18:01.281486+00:00",
+ "headline_count": 3,
+ "summary": "3 stories today, led by coverage of Politics & Government and Economy & Business.",
+ "items": [
+  {
+   "title": "Stock trading ban for all three government branches clears House in final weeks of GOP majority",
+   "link": "https://www.foxnews.com/politics/stock-trading-ban-all-three-government-branches-clears-house-panel-final-weeks-gop-majority",
+   "tags": [
+    "Congress & Legislation",
+    "Elections & Voting"
+   ],
+   "sources": [
+    "Fox News",
+    "NPR",
+    "The Guardian",
+    "The New York Times"
+   ],
+   "source_count": 4,
+   "experts": [
+    {
+     "name": "Muhlhausen, David",
+     "title": "Adjunct Faculty; Research Fellow in Empirical Policy Analysis, The Heritage Foundation",
+     "college": "Policy & Gov",
+     "credentials": null,
+     "tier": "Primary",
+     "email": "dmuhlhau@gmu.edu",
+     "profile_url": "https://schar.gmu.edu/profiles/dmuhlhau",
+     "match_percentage": 59
+    },
+    {
+     "name": "Jaffer, Jamil",
+     "title": "Assistant Professor of Law; Founder and Executive Director",
+     "college": "Law",
+     "credentials": "BA, JD, MA",
+     "tier": "Primary",
+     "email": "jjaffer@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/jaffer_jamil_n",
+     "match_percentage": 50
+    },
+    {
+     "name": "Rozell, Mark",
+     "title": "Dean and Professor of Public Policy; Ruth D. Hazel and John T. Hazel",
+     "college": "Policy & Gov",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://schar.gmu.edu/profiles/mrozell",
+     "match_percentage": 50
+    },
+    {
+     "name": "Dorpenyo, Isidore",
+     "title": "Associate Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MS, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": null,
+     "match_percentage": 41
+    },
+    {
+     "name": "Martinelli, Cesar",
+     "title": "Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MS, PhD",
+     "tier": "Primary",
+     "email": "cmarti33@gmu.edu",
+     "profile_url": "https://economics.gmu.edu/people/cmarti33",
+     "match_percentage": 41
+    }
+   ],
+   "category": "Politics & Government"
+  },
+  {
+   "title": "Trump Wrote to Fed Officials Pushing for Lower Interest Rates Before December Meeting",
+   "link": "https://www.nytimes.com/2026/12/08/business/trump-federal-reserve-interest-rates.html",
+   "tags": [
+    "Fed & Monetary Policy"
+   ],
+   "sources": [
+    "BBC",
+    "NPR",
+    "The Guardian",
+    "The New York Times"
+   ],
+   "source_count": 4,
+   "experts": [
+    {
+     "name": "Pilloff, Steven",
+     "title": "Instructional Professor of Finance",
+     "college": "Business",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "spilloff@gmu.edu",
+     "profile_url": "https://business.gmu.edu/profiles/spilloff",
+     "match_percentage": 82
+    },
+    {
+     "name": "Jones, Garett",
+     "title": "Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MPA, MA, PhD",
+     "tier": "Primary",
+     "email": "gjonesb@gmu.edu",
+     "profile_url": "https://economics.gmu.edu/people/gjonesb",
+     "match_percentage": 65
+    },
+    {
+     "name": "Verret, J.W.",
+     "title": "Associate Professor of Law",
+     "college": "Law",
+     "credentials": "BS, MA, JD",
+     "tier": "Secondary",
+     "email": "jverret@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/verret_jw",
+     "match_percentage": 65
+    }
+   ],
+   "category": "Economy & Business"
+  },
+  {
+   "title": "Trump administration removes American Bar Association as official accreditor of law schools",
+   "link": "https://www.theguardian.com/us-news/2026/dec/09/trump-administration-american-bar-association-law-school-accreditor",
+   "tags": [
+    "Presidency & Executive Branch"
+   ],
+   "sources": [
+    "Fox News",
+    "The Guardian",
+    "The New York Times"
+   ],
+   "source_count": 3,
+   "experts": [
+    {
+     "name": "Buckley, Francis",
+     "title": "George Mason University Foundation Professor of Law",
+     "college": "Law",
+     "credentials": "BA, LLB, LLM",
+     "tier": "Primary",
+     "email": "fbuckley@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/buckley_francis",
+     "match_percentage": 82
+    },
+    {
+     "name": "Rozell, Mark",
+     "title": "Dean and Professor of Public Policy; Ruth D. Hazel and John T. Hazel",
+     "college": "Policy & Gov",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://schar.gmu.edu/profiles/mrozell",
+     "match_percentage": 82
+    },
+    {
+     "name": "Dueck, Colin",
+     "title": "Professor",
+     "college": "Policy & Gov",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://schar.gmu.edu/profiles/cdueck",
+     "match_percentage": 74
+    },
+    {
+     "name": "Jaffer, Jamil",
+     "title": "Assistant Professor of Law; Founder and Executive Director",
+     "college": "Law",
+     "credentials": "BA, JD, MA",
+     "tier": "Primary",
+     "email": "jjaffer@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/jaffer_jamil_n",
+     "match_percentage": 65
+    },
+    {
+     "name": "Lund, Nelson",
+     "title": "Distinguished University Professor",
+     "college": "Law",
+     "credentials": "BA, MA, PhD, JD",
+     "tier": "Secondary",
+     "email": "nlund@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/lund_nelson",
+     "match_percentage": 65
+    }
+   ],
+   "category": "Politics & Government"
+  }
+ ]
+}

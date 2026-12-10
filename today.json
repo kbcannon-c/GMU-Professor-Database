@@ -1,103 +1,23 @@
 {
- "generated_at": "2026-12-08T22:13:17.737031+00:00",
- "headline_count": 4,
- "summary": "4 stories today, led by coverage of Politics & Government and Climate & Environment.",
+ "generated_at": "2026-12-10T01:18:01.281486+00:00",
+ "headline_count": 3,
+ "summary": "3 stories today, led by coverage of Politics & Government and Economy & Business.",
  "items": [
   {
-   "title": "Alexandria Ocasio-Cortez announces run for US Senate, ending presidential speculation for 2028",
-   "link": "https://www.theguardian.com/us-news/2026/dec/08/aoc-run-new-york-senate",
+   "title": "Stock trading ban for all three government branches clears House in final weeks of GOP majority",
+   "link": "https://www.foxnews.com/politics/stock-trading-ban-all-three-government-branches-clears-house-panel-final-weeks-gop-majority",
    "tags": [
     "Congress & Legislation",
-    "Elections & Voting",
-    "State & Local Government"
+    "Elections & Voting"
    ],
    "sources": [
-    "BBC",
+    "Fox News",
     "NPR",
     "The Guardian",
     "The New York Times"
    ],
    "source_count": 4,
    "experts": [
-    {
-     "name": "Rozell, Mark",
-     "title": "Dean and Professor of Public Policy; Ruth D. Hazel and John T. Hazel",
-     "college": "Policy & Gov",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": "https://schar.gmu.edu/profiles/mrozell",
-     "match_percentage": 78
-    },
-    {
-     "name": "Martinelli, Cesar",
-     "title": "Professor",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MS, PhD",
-     "tier": "Primary",
-     "email": "cmarti33@gmu.edu",
-     "profile_url": "https://economics.gmu.edu/people/cmarti33",
-     "match_percentage": 48
-    },
-    {
-     "name": "Lyons, Terrence P.",
-     "title": "Professor of Conflict Analysis and Resolution",
-     "college": "Peace & Conflict",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": "tlyons1@gmu.edu",
-     "profile_url": "https://carterschool.gmu.edu/profiles/tlyons1",
-     "match_percentage": 48
-    },
-    {
-     "name": "McAuliffe, Terence",
-     "title": "Distinguished Visiting Professor of Practice",
-     "college": "Policy & Gov",
-     "credentials": "BA, JD",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": "https://schar.gmu.edu/profiles/mcauliffe",
-     "match_percentage": 48
-    },
-    {
-     "name": "Dorpenyo, Isidore",
-     "title": "Associate Professor",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MS, PhD",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": null,
-     "match_percentage": 39
-    }
-   ],
-   "category": "Politics & Government"
-  },
-  {
-   "title": "Supreme court justices appear split over Trump-backed push for voters to prove citizenship \u2013 as it happened",
-   "link": "https://www.theguardian.com/us-news/live/2026/dec/08/supreme-court-voting-rights-arizona-non-citizen-trump-latest",
-   "tags": [
-    "Elections & Voting",
-    "Supreme Court & Constitutional Law",
-    "Congress & Legislation"
-   ],
-   "sources": [
-    "Ars Technica",
-    "NPR",
-    "The Guardian",
-    "The New York Times"
-   ],
-   "source_count": 4,
-   "experts": [
-    {
-     "name": "Rozell, Mark",
-     "title": "Dean and Professor of Public Policy; Ruth D. Hazel and John T. Hazel",
-     "college": "Policy & Gov",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": "https://schar.gmu.edu/profiles/mrozell",
-     "match_percentage": 57
-    },
     {
      "name": "Muhlhausen, David",
      "title": "Adjunct Faculty; Research Fellow in Empirical Policy Analysis, The Heritage Foundation",
@@ -106,17 +26,27 @@
      "tier": "Primary",
      "email": "dmuhlhau@gmu.edu",
      "profile_url": "https://schar.gmu.edu/profiles/dmuhlhau",
-     "match_percentage": 57
+     "match_percentage": 59
     },
     {
-     "name": "Somin, Ilya",
-     "title": "Professor of Law, Antonin Scalia Law School; B. Kenneth Simon Chair in Constitutional Studies at the Cato Institute; University Affiliate, Schar School of Policy and Government",
-     "college": "Policy & Gov",
-     "credentials": null,
+     "name": "Jaffer, Jamil",
+     "title": "Assistant Professor of Law; Founder and Executive Director",
+     "college": "Law",
+     "credentials": "BA, JD, MA",
      "tier": "Primary",
-     "email": "isomin@gmu.edu",
-     "profile_url": "https://schar.gmu.edu/profiles/isomin",
-     "match_percentage": 57
+     "email": "jjaffer@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/jaffer_jamil_n",
+     "match_percentage": 50
+    },
+    {
+     "name": "Rozell, Mark",
+     "title": "Dean and Professor of Public Policy; Ruth D. Hazel and John T. Hazel",
+     "college": "Policy & Gov",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://schar.gmu.edu/profiles/mrozell",
+     "match_percentage": 50
     },
     {
      "name": "Dorpenyo, Isidore",
@@ -126,7 +56,7 @@
      "tier": "Primary",
      "email": null,
      "profile_url": null,
-     "match_percentage": 48
+     "match_percentage": 41
     },
     {
      "name": "Martinelli, Cesar",
@@ -136,143 +66,123 @@
      "tier": "Primary",
      "email": "cmarti33@gmu.edu",
      "profile_url": "https://economics.gmu.edu/people/cmarti33",
-     "match_percentage": 48
+     "match_percentage": 41
     }
    ],
    "category": "Politics & Government"
   },
   {
-   "title": "AOC Made Her High-Stakes Senate Decision After Sharing Her Musings on Social Media",
-   "link": "https://www.nytimes.com/2026/12/08/us/politics/alexandria-ocasio-cortez-senate-decision.html",
+   "title": "Trump Wrote to Fed Officials Pushing for Lower Interest Rates Before December Meeting",
+   "link": "https://www.nytimes.com/2026/12/08/business/trump-federal-reserve-interest-rates.html",
    "tags": [
-    "Congress & Legislation",
-    "Social Media & Disinformation"
+    "Fed & Monetary Policy"
    ],
    "sources": [
     "BBC",
-    "The Guardian",
-    "The New York Times"
-   ],
-   "source_count": 3,
-   "experts": [
-    {
-     "name": "Kim, Sojung",
-     "title": "Associate Professor",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": "https://communication.gmu.edu/people/skim205",
-     "match_percentage": 50
-    },
-    {
-     "name": "Rouge (Shedd), Juliette",
-     "title": "Adjunct Faculty, Carter School",
-     "college": "Peace & Conflict",
-     "credentials": null,
-     "tier": "Primary",
-     "email": "jrouge@gmu.edu",
-     "profile_url": "https://carterschool.gmu.edu/profiles/jrouge",
-     "match_percentage": 50
-    },
-    {
-     "name": "Greenberg, Nathaniel",
-     "title": "Associate Professor of Arabic",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": "ngreenbe@gmu.edu",
-     "profile_url": "https://mcl.gmu.edu/people/ngreenbe",
-     "match_percentage": 41
-    },
-    {
-     "name": "Karmegam, Sabari Rajan",
-     "title": "Assistant Professor of Information Systems and Operations Management. BE 2002",
-     "college": "Business",
-     "credentials": "MBA, PhD",
-     "tier": "Primary",
-     "email": "skarmega@gmu.edu",
-     "profile_url": "https://business.gmu.edu/profiles/skarmega",
-     "match_percentage": 32
-    },
-    {
-     "name": "Plotnick, Jeremy",
-     "title": "Instructional Assistant Professor of Business Foundations",
-     "college": "Business",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": "jplotnic@gmu.edu",
-     "profile_url": "https://business.gmu.edu/profiles/jplotnic",
-     "match_percentage": 32
-    }
-   ],
-   "category": "Politics & Government"
-  },
-  {
-   "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
-   "link": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
-   "tags": [
-    "Climate Change & Policy"
-   ],
-   "sources": [
     "NPR",
     "The Guardian",
     "The New York Times"
    ],
+   "source_count": 4,
+   "experts": [
+    {
+     "name": "Pilloff, Steven",
+     "title": "Instructional Professor of Finance",
+     "college": "Business",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "spilloff@gmu.edu",
+     "profile_url": "https://business.gmu.edu/profiles/spilloff",
+     "match_percentage": 82
+    },
+    {
+     "name": "Jones, Garett",
+     "title": "Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MPA, MA, PhD",
+     "tier": "Primary",
+     "email": "gjonesb@gmu.edu",
+     "profile_url": "https://economics.gmu.edu/people/gjonesb",
+     "match_percentage": 65
+    },
+    {
+     "name": "Verret, J.W.",
+     "title": "Associate Professor of Law",
+     "college": "Law",
+     "credentials": "BS, MA, JD",
+     "tier": "Secondary",
+     "email": "jverret@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/verret_jw",
+     "match_percentage": 65
+    }
+   ],
+   "category": "Economy & Business"
+  },
+  {
+   "title": "Trump administration removes American Bar Association as official accreditor of law schools",
+   "link": "https://www.theguardian.com/us-news/2026/dec/09/trump-administration-american-bar-association-law-school-accreditor",
+   "tags": [
+    "Presidency & Executive Branch"
+   ],
+   "sources": [
+    "Fox News",
+    "The Guardian",
+    "The New York Times"
+   ],
    "source_count": 3,
    "experts": [
     {
-     "name": "Moller Ferreira, Celso",
-     "title": "Professor",
-     "college": "Engineering & Computing",
-     "credentials": "MS, PhD",
+     "name": "Buckley, Francis",
+     "title": "George Mason University Foundation Professor of Law",
+     "college": "Law",
+     "credentials": "BA, LLB, LLM",
+     "tier": "Primary",
+     "email": "fbuckley@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/buckley_francis",
+     "match_percentage": 82
+    },
+    {
+     "name": "Rozell, Mark",
+     "title": "Dean and Professor of Public Policy; Ruth D. Hazel and John T. Hazel",
+     "college": "Policy & Gov",
+     "credentials": "BA, MA, PhD",
      "tier": "Primary",
      "email": null,
-     "profile_url": null,
-     "match_percentage": 100
+     "profile_url": "https://schar.gmu.edu/profiles/mrozell",
+     "match_percentage": 82
     },
     {
-     "name": "Kotcher, John",
-     "title": "Research Associate Professor",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BS, MS, PhD",
+     "name": "Dueck, Colin",
+     "title": "Professor",
+     "college": "Policy & Gov",
+     "credentials": "BA, MA, PhD",
      "tier": "Primary",
-     "email": "jkotcher@gmu.edu",
-     "profile_url": "https://communication.gmu.edu/people/jkotcher",
-     "match_percentage": 100
+     "email": null,
+     "profile_url": "https://schar.gmu.edu/profiles/cdueck",
+     "match_percentage": 74
     },
     {
-     "name": "Henneman, Lucas",
-     "title": "Assistant Professor",
-     "college": "Engineering & Computing",
-     "credentials": "BS, MS, PhD",
+     "name": "Jaffer, Jamil",
+     "title": "Assistant Professor of Law; Founder and Executive Director",
+     "college": "Law",
+     "credentials": "BA, JD, MA",
      "tier": "Primary",
-     "email": "lhennem@gmu.edu",
-     "profile_url": "https://cec.gmu.edu/profiles/lhennem",
-     "match_percentage": 91
+     "email": "jjaffer@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/jaffer_jamil_n",
+     "match_percentage": 65
     },
     {
-     "name": "Craig, Richard T.",
-     "title": "Associate Professor and",
-     "college": "Humanities & Social Sciences",
-     "credentials": "MA, BA, PhD",
-     "tier": "Primary",
-     "email": "rcraig@gmu.edu",
-     "profile_url": "https://communication.gmu.edu/people/rcraig",
-     "match_percentage": 91
-    },
-    {
-     "name": "Maibach, Edward Wile",
-     "title": "Distinguished University Professor (Emeritus)",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, PhD, MPH",
-     "tier": "Primary",
-     "email": "emaibach@gmu.edu",
-     "profile_url": "https://communication.gmu.edu/people/emaibach",
-     "match_percentage": 91
+     "name": "Lund, Nelson",
+     "title": "Distinguished University Professor",
+     "college": "Law",
+     "credentials": "BA, MA, PhD, JD",
+     "tier": "Secondary",
+     "email": "nlund@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/lund_nelson",
+     "match_percentage": 65
     }
    ],
-   "category": "Climate & Environment"
+   "category": "Politics & Government"
   }
  ]
 }
