@@ -1,42 +1,110 @@
 {
- "generated_at": "2026-12-10T01:18:01.281486+00:00",
+ "generated_at": "2026-12-11T04:10:23.676510+00:00",
  "headline_count": 3,
- "summary": "3 stories today, led by coverage of Politics & Government and Economy & Business.",
+ "summary": "3 stories today, led by coverage of Politics & Government and Foreign Policy & Security.",
  "items": [
   {
-   "title": "Stock trading ban for all three government branches clears House in final weeks of GOP majority",
-   "link": "https://www.foxnews.com/politics/stock-trading-ban-all-three-government-branches-clears-house-panel-final-weeks-gop-majority",
+   "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+   "link": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
    "tags": [
-    "Congress & Legislation",
-    "Elections & Voting"
+    "China & U.S.-China Relations",
+    "Social Media & Disinformation",
+    "Immigration & Demographics",
+    "Neuroscience & Brain Research"
    ],
    "sources": [
+    "BBC",
     "Fox News",
-    "NPR",
+    "The Guardian"
+   ],
+   "source_count": 3,
+   "experts": [
+    {
+     "name": "Karmegam, Sabari Rajan",
+     "title": "Assistant Professor of Information Systems and Operations Management. BE 2002",
+     "college": "Business",
+     "credentials": "MBA, PhD",
+     "tier": "Primary",
+     "email": "skarmega@gmu.edu",
+     "profile_url": "https://business.gmu.edu/profiles/skarmega",
+     "match_percentage": 39
+    },
+    {
+     "name": "Kim, Sojung",
+     "title": "Associate Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://communication.gmu.edu/people/skim205",
+     "match_percentage": 39
+    },
+    {
+     "name": "Lucia Liu, Huwy-min",
+     "title": "Associate Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://soan.gmu.edu/people/hliu27",
+     "match_percentage": 39
+    },
+    {
+     "name": "Rouge (Shedd), Juliette",
+     "title": "Adjunct Faculty, Carter School",
+     "college": "Peace & Conflict",
+     "credentials": null,
+     "tier": "Primary",
+     "email": "jrouge@gmu.edu",
+     "profile_url": "https://carterschool.gmu.edu/profiles/jrouge",
+     "match_percentage": 39
+    },
+    {
+     "name": "Zhang, Ketian",
+     "title": "Associate Professor",
+     "college": "Policy & Gov",
+     "credentials": "BA, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://schar.gmu.edu/profiles/kzhang20",
+     "match_percentage": 39
+    }
+   ],
+   "category": "Foreign Policy & Security"
+  },
+  {
+   "title": "FBI names Trump an \u2018honorary special agent\u2019 despite his 34 felony convictions",
+   "link": "https://www.theguardian.com/us-news/2026/dec/10/trump-fbi-honorary-special-agent",
+   "tags": [
+    "Elections & Voting",
+    "History & Historical Scholarship"
+   ],
+   "sources": [
+    "BBC",
     "The Guardian",
     "The New York Times"
    ],
-   "source_count": 4,
+   "source_count": 3,
    "experts": [
     {
-     "name": "Muhlhausen, David",
-     "title": "Adjunct Faculty; Research Fellow in Empirical Policy Analysis, The Heritage Foundation",
-     "college": "Policy & Gov",
-     "credentials": null,
+     "name": "Genetin-Pilawa, C. Joseph",
+     "title": "Associate Professor of History",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
      "tier": "Primary",
-     "email": "dmuhlhau@gmu.edu",
-     "profile_url": "https://schar.gmu.edu/profiles/dmuhlhau",
+     "email": "cgenetin@gmu.edu",
+     "profile_url": "https://historyarthistory.gmu.edu/people/cgenetin",
      "match_percentage": 59
     },
     {
-     "name": "Jaffer, Jamil",
-     "title": "Assistant Professor of Law; Founder and Executive Director",
-     "college": "Law",
-     "credentials": "BA, JD, MA",
+     "name": "Flores, Thomas E.",
+     "title": "Associate Professor and Director of Graduate Programs",
+     "college": "Peace & Conflict",
+     "credentials": "BA, PhD",
      "tier": "Primary",
-     "email": "jjaffer@gmu.edu",
-     "profile_url": "https://law.gmu.edu/directory/profiles/jaffer_jamil_n",
-     "match_percentage": 50
+     "email": "tflores2@gmu.edu",
+     "profile_url": "https://carterschool.gmu.edu/profiles/tflores2",
+     "match_percentage": 59
     },
     {
      "name": "Rozell, Mark",
@@ -46,17 +114,7 @@
      "tier": "Primary",
      "email": null,
      "profile_url": "https://schar.gmu.edu/profiles/mrozell",
-     "match_percentage": 50
-    },
-    {
-     "name": "Dorpenyo, Isidore",
-     "title": "Associate Professor",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MS, PhD",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": null,
-     "match_percentage": 41
+     "match_percentage": 59
     },
     {
      "name": "Martinelli, Cesar",
@@ -66,66 +124,29 @@
      "tier": "Primary",
      "email": "cmarti33@gmu.edu",
      "profile_url": "https://economics.gmu.edu/people/cmarti33",
-     "match_percentage": 41
+     "match_percentage": 50
+    },
+    {
+     "name": "Smith, Suzanne E.",
+     "title": "Professor of History",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "smisuze@gmu.edu",
+     "profile_url": "https://aaas.gmu.edu/people/smisuze",
+     "match_percentage": 50
     }
    ],
    "category": "Politics & Government"
   },
   {
-   "title": "Trump Wrote to Fed Officials Pushing for Lower Interest Rates Before December Meeting",
-   "link": "https://www.nytimes.com/2026/12/08/business/trump-federal-reserve-interest-rates.html",
-   "tags": [
-    "Fed & Monetary Policy"
-   ],
-   "sources": [
-    "BBC",
-    "NPR",
-    "The Guardian",
-    "The New York Times"
-   ],
-   "source_count": 4,
-   "experts": [
-    {
-     "name": "Pilloff, Steven",
-     "title": "Instructional Professor of Finance",
-     "college": "Business",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": "spilloff@gmu.edu",
-     "profile_url": "https://business.gmu.edu/profiles/spilloff",
-     "match_percentage": 82
-    },
-    {
-     "name": "Jones, Garett",
-     "title": "Professor",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MPA, MA, PhD",
-     "tier": "Primary",
-     "email": "gjonesb@gmu.edu",
-     "profile_url": "https://economics.gmu.edu/people/gjonesb",
-     "match_percentage": 65
-    },
-    {
-     "name": "Verret, J.W.",
-     "title": "Associate Professor of Law",
-     "college": "Law",
-     "credentials": "BS, MA, JD",
-     "tier": "Secondary",
-     "email": "jverret@gmu.edu",
-     "profile_url": "https://law.gmu.edu/directory/profiles/verret_jw",
-     "match_percentage": 65
-    }
-   ],
-   "category": "Economy & Business"
-  },
-  {
-   "title": "Trump administration removes American Bar Association as official accreditor of law schools",
-   "link": "https://www.theguardian.com/us-news/2026/dec/09/trump-administration-american-bar-association-law-school-accreditor",
+   "title": "Republicans Opposed to Nvidia\u2019s Jensen Huang Mark a New Divide Within the Party",
+   "link": "https://www.nytimes.com/2026/12/10/us/politics/nvidia-huang-republicans-trump-rubio.html",
    "tags": [
     "Presidency & Executive Branch"
    ],
    "sources": [
-    "Fox News",
+    "BBC",
     "The Guardian",
     "The New York Times"
    ],
@@ -139,17 +160,7 @@
      "tier": "Primary",
      "email": "fbuckley@gmu.edu",
      "profile_url": "https://law.gmu.edu/directory/profiles/buckley_francis",
-     "match_percentage": 82
-    },
-    {
-     "name": "Rozell, Mark",
-     "title": "Dean and Professor of Public Policy; Ruth D. Hazel and John T. Hazel",
-     "college": "Policy & Gov",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": "https://schar.gmu.edu/profiles/mrozell",
-     "match_percentage": 82
+     "match_percentage": 74
     },
     {
      "name": "Dueck, Colin",
@@ -169,6 +180,16 @@
      "tier": "Primary",
      "email": "jjaffer@gmu.edu",
      "profile_url": "https://law.gmu.edu/directory/profiles/jaffer_jamil_n",
+     "match_percentage": 65
+    },
+    {
+     "name": "Rozell, Mark",
+     "title": "Dean and Professor of Public Policy; Ruth D. Hazel and John T. Hazel",
+     "college": "Policy & Gov",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://schar.gmu.edu/profiles/mrozell",
      "match_percentage": 65
     },
     {
