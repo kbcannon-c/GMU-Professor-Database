@@ -1,54 +1,26 @@
 {
- "generated_at": "2026-12-11T04:10:23.676510+00:00",
- "headline_count": 3,
- "summary": "3 stories today, led by coverage of Politics & Government and Foreign Policy & Security.",
+ "generated_at": "2026-12-12T03:58:14.357193+00:00",
+ "headline_count": 1,
+ "summary": "1 story today, led by coverage of Politics & Government.",
  "items": [
   {
-   "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
-   "link": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
+   "title": "Milwaukee Islamic center shooting: one person killed and shooter also dead after \u2018targeted attack on the Muslim community\u2019 \u2013 as it happened",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates",
    "tags": [
-    "China & U.S.-China Relations",
-    "Social Media & Disinformation",
-    "Immigration & Demographics",
-    "Neuroscience & Brain Research"
+    "Political Polarization & Extremism",
+    "Elections & Voting",
+    "Presidency & Executive Branch",
+    "Criminal Justice & Policing"
    ],
    "sources": [
     "BBC",
     "Fox News",
-    "The Guardian"
+    "NPR",
+    "The Guardian",
+    "The New York Times"
    ],
-   "source_count": 3,
+   "source_count": 5,
    "experts": [
-    {
-     "name": "Karmegam, Sabari Rajan",
-     "title": "Assistant Professor of Information Systems and Operations Management. BE 2002",
-     "college": "Business",
-     "credentials": "MBA, PhD",
-     "tier": "Primary",
-     "email": "skarmega@gmu.edu",
-     "profile_url": "https://business.gmu.edu/profiles/skarmega",
-     "match_percentage": 39
-    },
-    {
-     "name": "Kim, Sojung",
-     "title": "Associate Professor",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": "https://communication.gmu.edu/people/skim205",
-     "match_percentage": 39
-    },
-    {
-     "name": "Lucia Liu, Huwy-min",
-     "title": "Associate Professor",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": "https://soan.gmu.edu/people/hliu27",
-     "match_percentage": 39
-    },
     {
      "name": "Rouge (Shedd), Juliette",
      "title": "Adjunct Faculty, Carter School",
@@ -57,35 +29,28 @@
      "tier": "Primary",
      "email": "jrouge@gmu.edu",
      "profile_url": "https://carterschool.gmu.edu/profiles/jrouge",
-     "match_percentage": 39
+     "match_percentage": 59
     },
     {
-     "name": "Zhang, Ketian",
-     "title": "Associate Professor",
+     "name": "Rozell, Mark",
+     "title": "Dean and Professor of Public Policy; Ruth D. Hazel and John T. Hazel",
      "college": "Policy & Gov",
-     "credentials": "BA, PhD",
+     "credentials": "BA, MA, PhD",
      "tier": "Primary",
      "email": null,
-     "profile_url": "https://schar.gmu.edu/profiles/kzhang20",
-     "match_percentage": 39
-    }
-   ],
-   "category": "Foreign Policy & Security"
-  },
-  {
-   "title": "FBI names Trump an \u2018honorary special agent\u2019 despite his 34 felony convictions",
-   "link": "https://www.theguardian.com/us-news/2026/dec/10/trump-fbi-honorary-special-agent",
-   "tags": [
-    "Elections & Voting",
-    "History & Historical Scholarship"
-   ],
-   "sources": [
-    "BBC",
-    "The Guardian",
-    "The New York Times"
-   ],
-   "source_count": 3,
-   "experts": [
+     "profile_url": "https://schar.gmu.edu/profiles/mrozell",
+     "match_percentage": 59
+    },
+    {
+     "name": "Ahmad, Afra",
+     "title": "Term Associate Professor of Psychology and Director of the MPS Program",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "aahmad14@gmu.edu",
+     "profile_url": "https://psychology.gmu.edu/people/aahmad14",
+     "match_percentage": 43
+    },
     {
      "name": "Genetin-Pilawa, C. Joseph",
      "title": "Associate Professor of History",
@@ -94,113 +59,17 @@
      "tier": "Primary",
      "email": "cgenetin@gmu.edu",
      "profile_url": "https://historyarthistory.gmu.edu/people/cgenetin",
-     "match_percentage": 59
+     "match_percentage": 43
     },
     {
-     "name": "Flores, Thomas E.",
-     "title": "Associate Professor and Director of Graduate Programs",
+     "name": "Chavis, Jr. Charles L.",
+     "title": "Assistant Professor of Conflict Resolution and History",
      "college": "Peace & Conflict",
      "credentials": "BA, PhD",
      "tier": "Primary",
-     "email": "tflores2@gmu.edu",
-     "profile_url": "https://carterschool.gmu.edu/profiles/tflores2",
-     "match_percentage": 59
-    },
-    {
-     "name": "Rozell, Mark",
-     "title": "Dean and Professor of Public Policy; Ruth D. Hazel and John T. Hazel",
-     "college": "Policy & Gov",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
      "email": null,
-     "profile_url": "https://schar.gmu.edu/profiles/mrozell",
-     "match_percentage": 59
-    },
-    {
-     "name": "Martinelli, Cesar",
-     "title": "Professor",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MS, PhD",
-     "tier": "Primary",
-     "email": "cmarti33@gmu.edu",
-     "profile_url": "https://economics.gmu.edu/people/cmarti33",
-     "match_percentage": 50
-    },
-    {
-     "name": "Smith, Suzanne E.",
-     "title": "Professor of History",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": "smisuze@gmu.edu",
-     "profile_url": "https://aaas.gmu.edu/people/smisuze",
-     "match_percentage": 50
-    }
-   ],
-   "category": "Politics & Government"
-  },
-  {
-   "title": "Republicans Opposed to Nvidia\u2019s Jensen Huang Mark a New Divide Within the Party",
-   "link": "https://www.nytimes.com/2026/12/10/us/politics/nvidia-huang-republicans-trump-rubio.html",
-   "tags": [
-    "Presidency & Executive Branch"
-   ],
-   "sources": [
-    "BBC",
-    "The Guardian",
-    "The New York Times"
-   ],
-   "source_count": 3,
-   "experts": [
-    {
-     "name": "Buckley, Francis",
-     "title": "George Mason University Foundation Professor of Law",
-     "college": "Law",
-     "credentials": "BA, LLB, LLM",
-     "tier": "Primary",
-     "email": "fbuckley@gmu.edu",
-     "profile_url": "https://law.gmu.edu/directory/profiles/buckley_francis",
-     "match_percentage": 74
-    },
-    {
-     "name": "Dueck, Colin",
-     "title": "Professor",
-     "college": "Policy & Gov",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": "https://schar.gmu.edu/profiles/cdueck",
-     "match_percentage": 74
-    },
-    {
-     "name": "Jaffer, Jamil",
-     "title": "Assistant Professor of Law; Founder and Executive Director",
-     "college": "Law",
-     "credentials": "BA, JD, MA",
-     "tier": "Primary",
-     "email": "jjaffer@gmu.edu",
-     "profile_url": "https://law.gmu.edu/directory/profiles/jaffer_jamil_n",
-     "match_percentage": 65
-    },
-    {
-     "name": "Rozell, Mark",
-     "title": "Dean and Professor of Public Policy; Ruth D. Hazel and John T. Hazel",
-     "college": "Policy & Gov",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": "https://schar.gmu.edu/profiles/mrozell",
-     "match_percentage": 65
-    },
-    {
-     "name": "Lund, Nelson",
-     "title": "Distinguished University Professor",
-     "college": "Law",
-     "credentials": "BA, MA, PhD, JD",
-     "tier": "Secondary",
-     "email": "nlund@gmu.edu",
-     "profile_url": "https://law.gmu.edu/directory/profiles/lund_nelson",
-     "match_percentage": 65
+     "profile_url": "https://carterschool.gmu.edu/profiles/cchavis2",
+     "match_percentage": 43
     }
    ],
    "category": "Politics & Government"

@@ -1,0 +1,78 @@
+{
+ "generated_at": "2026-12-12T03:58:14.357193+00:00",
+ "headline_count": 1,
+ "summary": "1 story today, led by coverage of Politics & Government.",
+ "items": [
+  {
+   "title": "Milwaukee Islamic center shooting: one person killed and shooter also dead after \u2018targeted attack on the Muslim community\u2019 \u2013 as it happened",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates",
+   "tags": [
+    "Political Polarization & Extremism",
+    "Elections & Voting",
+    "Presidency & Executive Branch",
+    "Criminal Justice & Policing"
+   ],
+   "sources": [
+    "BBC",
+    "Fox News",
+    "NPR",
+    "The Guardian",
+    "The New York Times"
+   ],
+   "source_count": 5,
+   "experts": [
+    {
+     "name": "Rouge (Shedd), Juliette",
+     "title": "Adjunct Faculty, Carter School",
+     "college": "Peace & Conflict",
+     "credentials": null,
+     "tier": "Primary",
+     "email": "jrouge@gmu.edu",
+     "profile_url": "https://carterschool.gmu.edu/profiles/jrouge",
+     "match_percentage": 59
+    },
+    {
+     "name": "Rozell, Mark",
+     "title": "Dean and Professor of Public Policy; Ruth D. Hazel and John T. Hazel",
+     "college": "Policy & Gov",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://schar.gmu.edu/profiles/mrozell",
+     "match_percentage": 59
+    },
+    {
+     "name": "Ahmad, Afra",
+     "title": "Term Associate Professor of Psychology and Director of the MPS Program",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "aahmad14@gmu.edu",
+     "profile_url": "https://psychology.gmu.edu/people/aahmad14",
+     "match_percentage": 43
+    },
+    {
+     "name": "Genetin-Pilawa, C. Joseph",
+     "title": "Associate Professor of History",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "cgenetin@gmu.edu",
+     "profile_url": "https://historyarthistory.gmu.edu/people/cgenetin",
+     "match_percentage": 43
+    },
+    {
+     "name": "Chavis, Jr. Charles L.",
+     "title": "Assistant Professor of Conflict Resolution and History",
+     "college": "Peace & Conflict",
+     "credentials": "BA, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://carterschool.gmu.edu/profiles/cchavis2",
+     "match_percentage": 43
+    }
+   ],
+   "category": "Politics & Government"
+  }
+ ]
+}
