@@ -1,36 +1,24 @@
 {
- "generated_at": "2026-12-12T03:58:14.357193+00:00",
- "headline_count": 1,
- "summary": "1 story today, led by coverage of Politics & Government.",
+ "generated_at": "2026-12-13T02:34:06.265077+00:00",
+ "headline_count": 3,
+ "summary": "3 stories today, led by coverage of Politics & Government.",
  "items": [
   {
-   "title": "Milwaukee Islamic center shooting: one person killed and shooter also dead after \u2018targeted attack on the Muslim community\u2019 \u2013 as it happened",
-   "link": "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates",
+   "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+   "link": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
    "tags": [
-    "Political Polarization & Extremism",
-    "Elections & Voting",
     "Presidency & Executive Branch",
-    "Criminal Justice & Policing"
+    "State & Local Government",
+    "Labor Market & Employment",
+    "Consumer Finance & Banking"
    ],
    "sources": [
-    "BBC",
-    "Fox News",
     "NPR",
     "The Guardian",
     "The New York Times"
    ],
-   "source_count": 5,
+   "source_count": 3,
    "experts": [
-    {
-     "name": "Rouge (Shedd), Juliette",
-     "title": "Adjunct Faculty, Carter School",
-     "college": "Peace & Conflict",
-     "credentials": null,
-     "tier": "Primary",
-     "email": "jrouge@gmu.edu",
-     "profile_url": "https://carterschool.gmu.edu/profiles/jrouge",
-     "match_percentage": 59
-    },
     {
      "name": "Rozell, Mark",
      "title": "Dean and Professor of Public Policy; Ruth D. Hazel and John T. Hazel",
@@ -39,36 +27,183 @@
      "tier": "Primary",
      "email": null,
      "profile_url": "https://schar.gmu.edu/profiles/mrozell",
-     "match_percentage": 59
+     "match_percentage": 48
     },
     {
-     "name": "Ahmad, Afra",
-     "title": "Term Associate Professor of Psychology and Director of the MPS Program",
+     "name": "Gebril, Mohamed",
+     "title": "Associate Professor",
+     "college": "Engineering & Computing",
+     "credentials": "BS, MS, PhD",
+     "tier": "Primary",
+     "email": "mgebril@gmu.edu",
+     "profile_url": "https://cec.gmu.edu/profiles/mgebril",
+     "match_percentage": 39
+    },
+    {
+     "name": "Jaffer, Jamil",
+     "title": "Assistant Professor of Law; Founder and Executive Director",
+     "college": "Law",
+     "credentials": "BA, JD, MA",
+     "tier": "Primary",
+     "email": "jjaffer@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/jaffer_jamil_n",
+     "match_percentage": 39
+    },
+    {
+     "name": "Greenwood, Brad",
+     "title": "Professor of Information Systems and Operations Management",
+     "college": "Business",
+     "credentials": "BS, MBA, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": null,
+     "match_percentage": 37
+    },
+    {
+     "name": "Durant, Liza W.",
+     "title": "Associate Dean for Strategic Initiatives and Community Engagement and Professor",
+     "college": "Engineering & Computing",
+     "credentials": "BS, MS, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://cec.gmu.edu/profiles/ldurant2",
+     "match_percentage": 37
+    }
+   ],
+   "category": "Politics & Government"
+  },
+  {
+   "title": "Details emerge of deadly Milwaukee mosque shooting \u2013 and heroic response of security guards",
+   "link": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-dawa-mosque-shooting",
+   "tags": [
+    "Criminal Justice & Policing",
+    "Gun Policy & Second Amendment",
+    "Religion & Society"
+   ],
+   "sources": [
+    "BBC",
+    "NPR",
+    "The Guardian",
+    "The New York Times"
+   ],
+   "source_count": 4,
+   "experts": [
+    {
+     "name": "Gill, Charlotte",
+     "title": "Associate Professor",
      "college": "Humanities & Social Sciences",
      "credentials": "BA, MA, PhD",
      "tier": "Primary",
-     "email": "aahmad14@gmu.edu",
-     "profile_url": "https://psychology.gmu.edu/people/aahmad14",
-     "match_percentage": 43
+     "email": "cgill9@gmu.edu",
+     "profile_url": "https://cls.gmu.edu/people/cgill9",
+     "match_percentage": 48
     },
     {
-     "name": "Genetin-Pilawa, C. Joseph",
-     "title": "Associate Professor of History",
+     "name": "Dailey, Stephanie",
+     "title": "Assistant Professor of Education",
+     "college": "Ed & Human Development",
+     "credentials": "EdD",
+     "tier": "Primary",
+     "email": "sdailey@gmu.edu",
+     "profile_url": "https://cehd.gmu.edu/people/faculty/sdailey/",
+     "match_percentage": 39
+    },
+    {
+     "name": "Mullen, Lincoln",
+     "title": "Director",
      "college": "Humanities & Social Sciences",
      "credentials": "BA, MA, PhD",
      "tier": "Primary",
-     "email": "cgenetin@gmu.edu",
-     "profile_url": "https://historyarthistory.gmu.edu/people/cgenetin",
-     "match_percentage": 43
+     "email": "lmullen@gmu.edu",
+     "profile_url": "https://historyarthistory.gmu.edu/people/lmullen",
+     "match_percentage": 39
     },
     {
-     "name": "Chavis, Jr. Charles L.",
-     "title": "Assistant Professor of Conflict Resolution and History",
-     "college": "Peace & Conflict",
+     "name": "Ramsdell, Justin",
+     "title": "Associate Chair for Undergraduate Education",
+     "college": "Humanities & Social Sciences",
+     "credentials": "Professor of Psychology",
+     "tier": "Primary",
+     "email": "jramsde2@gmu.edu",
+     "profile_url": "https://psychology.gmu.edu/people/jramsde2",
+     "match_percentage": 39
+    },
+    {
+     "name": "Alvar\u00e9, Helen",
+     "title": "Robert A. Levy Endowed Chair in Law and Liberty",
+     "college": "Law",
+     "credentials": "BS, JD, MA",
+     "tier": "Primary",
+     "email": "halvare@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/alvare_helen",
+     "match_percentage": 39
+    }
+   ],
+   "category": "Politics & Government"
+  },
+  {
+   "title": "More than 70 protests under way in honor of Jacky Jie Cai Liang, who was fatally attacked on New York subway",
+   "link": "https://www.theguardian.com/us-news/2026/dec/12/national-protests-jacky-jie-cai-liang",
+   "tags": [
+    "State & Local Government",
+    "K-12 Education & School Choice",
+    "Immigration & Demographics"
+   ],
+   "sources": [
+    "BBC",
+    "NPR",
+    "The Guardian"
+   ],
+   "source_count": 3,
+   "experts": [
+    {
+     "name": "Winsler, Adam",
+     "title": "Professor of Psychology",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, PhD",
+     "tier": "Primary",
+     "email": "awinsler@gmu.edu",
+     "profile_url": "https://psychology.gmu.edu/people/awinsler",
+     "match_percentage": 78
+    },
+    {
+     "name": "Dailey, Stephanie",
+     "title": "Assistant Professor of Education",
+     "college": "Ed & Human Development",
+     "credentials": "EdD",
+     "tier": "Primary",
+     "email": "sdailey@gmu.edu",
+     "profile_url": "https://cehd.gmu.edu/people/faculty/sdailey/",
+     "match_percentage": 57
+    },
+    {
+     "name": "Garner, Pamela W.",
+     "title": "Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BSW, MA, PhD",
+     "tier": "Primary",
+     "email": "pgarner1@gmu.edu",
+     "profile_url": "https://integrative.gmu.edu/people/pgarner1",
+     "match_percentage": 57
+    },
+    {
+     "name": "Eckenwiler, Lisa A.",
+     "title": "Professor and Chair",
+     "college": "Humanities & Social Sciences",
      "credentials": "BA, PhD",
      "tier": "Primary",
      "email": null,
-     "profile_url": "https://carterschool.gmu.edu/profiles/cchavis2",
+     "profile_url": "https://philosophy.gmu.edu/people/leckenwi",
+     "match_percentage": 48
+    },
+    {
+     "name": "Holton, Anne",
+     "title": "Professor of Education",
+     "college": "Ed & Human Development",
+     "credentials": "JD",
+     "tier": "Primary",
+     "email": "aholton2@gmu.edu",
+     "profile_url": "https://cehd.gmu.edu/people/faculty/aholton2/",
      "match_percentage": 43
     }
    ],
