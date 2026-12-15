@@ -1,93 +1,35 @@
 {
- "generated_at": "2026-12-14T02:20:51.947216+00:00",
+ "generated_at": "2026-12-15T08:19:05.311054+00:00",
  "headline_count": 4,
- "summary": "4 stories today, led by coverage of Foreign Policy & Security, Politics & Government, and Arts, Media & Culture.",
+ "summary": "4 stories today, led by coverage of Politics & Government and Foreign Policy & Security.",
  "items": [
   {
-   "title": "Putin warns Europe, touts \u2018Satan 2\u2019 nuclear missile on 'combat duty' as leaders arrive for G20",
-   "link": "https://www.foxnews.com/world/putin-warns-europe-touts-satan-2-nuclear-missile-combat-duty-leaders-arrive-g20",
+   "title": "\u2018We are devastated\u2019: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision \u2013 as it happened",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
    "tags": [
-    "Russia & Ukraine",
-    "Defense & Military Policy",
-    "Aging & Long-Term Care",
-    "NATO"
+    "Supreme Court & Constitutional Law",
+    "Religion & Society",
+    "Congress & Legislation",
+    "Presidency & Executive Branch"
    ],
    "sources": [
-    "Fox News",
+    "BBC",
+    "NPR",
     "The Guardian",
     "The New York Times"
    ],
-   "source_count": 3,
+   "source_count": 4,
    "experts": [
     {
-     "name": "McCue-Weil, Leigh",
-     "title": "Professor and Department Chair",
-     "college": "Engineering & Computing",
-     "credentials": "BSE, MSE, PhD",
-     "tier": "Primary",
-     "email": "lmccuewe@gmu.edu",
-     "profile_url": "https://cec.gmu.edu/profiles/lmccuewe",
-     "match_percentage": 37
-    },
-    {
-     "name": "Barnes, Steven",
-     "title": "Associate Professor",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": "sbarnes3@gmu.edu",
-     "profile_url": "https://historyarthistory.gmu.edu/people/sbarnes3",
-     "match_percentage": 37
-    },
-    {
-     "name": "Staklo, Vadim",
-     "title": "Associate Professor, European History",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": "vstaklo@gmu.edu",
-     "profile_url": "https://historyarthistory.gmu.edu/people/vstaklo",
-     "match_percentage": 37
-    },
-    {
-     "name": "Jaffer, Jamil",
-     "title": "Assistant Professor of Law; Founder and Executive Director",
+     "name": "Alvar\u00e9, Helen",
+     "title": "Robert A. Levy Endowed Chair in Law and Liberty",
      "college": "Law",
-     "credentials": "BA, JD, MA",
+     "credentials": "BS, JD, MA",
      "tier": "Primary",
-     "email": "jjaffer@gmu.edu",
-     "profile_url": "https://law.gmu.edu/directory/profiles/jaffer_jamil_n",
-     "match_percentage": 37
+     "email": "halvare@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/alvare_helen",
+     "match_percentage": 57
     },
-    {
-     "name": "Krauss, Michael I.",
-     "title": "Professor Emeritus of Law",
-     "college": "Law",
-     "credentials": "BA, LLM, LLB",
-     "tier": "Primary",
-     "email": "mkrauss@gmu.edu",
-     "profile_url": "https://law.gmu.edu/directory/profiles/krauss_michael",
-     "match_percentage": 37
-    }
-   ],
-   "category": "Foreign Policy & Security"
-  },
-  {
-   "title": "Mikie Sherrill warns she'll be 'furious' if 2028 Democratic presidential lineup is 'all straight White men'",
-   "link": "https://www.foxnews.com/media/mikie-sherrill-warns-furious-2028-democratic-presidential-lineup-all-straight-white-men",
-   "tags": [
-    "Presidency & Executive Branch",
-    "State & Local Government",
-    "Gender & Women's Issues",
-    "Religion & Society"
-   ],
-   "sources": [
-    "Fox News",
-    "The Guardian",
-    "The New York Times"
-   ],
-   "source_count": 3,
-   "experts": [
     {
      "name": "Rozell, Mark",
      "title": "Dean and Professor of Public Policy; Ruth D. Hazel and John T. Hazel",
@@ -96,106 +38,56 @@
      "tier": "Primary",
      "email": null,
      "profile_url": "https://schar.gmu.edu/profiles/mrozell",
-     "match_percentage": 66
+     "match_percentage": 57
     },
     {
-     "name": "Owen, Julie E.",
-     "title": "Associate Professor of School of Integrative Studies",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MEd, PhD",
+     "name": "Holton, Anne",
+     "title": "Professor of Education",
+     "college": "Ed & Human Development",
+     "credentials": "JD",
      "tier": "Primary",
-     "email": "jowen4@gmu.edu",
-     "profile_url": "https://integrative.gmu.edu/people/jowen4",
-     "match_percentage": 51
+     "email": "aholton2@gmu.edu",
+     "profile_url": "https://cehd.gmu.edu/people/faculty/aholton2/",
+     "match_percentage": 49
     },
     {
-     "name": "Jung, Young A.",
-     "title": "Korean Graduate Advisor",
-     "college": "Humanities & Social Sciences",
-     "credentials": "MA, PhD",
+     "name": "Weinberger, Lael",
+     "title": "Assistant Professor of Law",
+     "college": "Law",
+     "credentials": "PhD, JD",
      "tier": "Primary",
-     "email": "yjung3@gmu.edu",
-     "profile_url": "https://mcl.gmu.edu/people/yjung3",
-     "match_percentage": 51
+     "email": "lweinber@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/weinberger_lael",
+     "match_percentage": 48
     },
     {
-     "name": "Koch, Lisa",
-     "title": "Professor, Literature",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": "lkoch@gmu.edu",
-     "profile_url": "https://english.gmu.edu/people/lkoch",
-     "match_percentage": 51
-    },
-    {
-     "name": "Dueck, Colin",
+     "name": "Garner, Pamela W.",
      "title": "Professor",
-     "college": "Policy & Gov",
-     "credentials": "BA, MA, PhD",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BSW, MA, PhD",
      "tier": "Primary",
-     "email": null,
-     "profile_url": "https://schar.gmu.edu/profiles/cdueck",
-     "match_percentage": 51
+     "email": "pgarner1@gmu.edu",
+     "profile_url": "https://integrative.gmu.edu/people/pgarner1",
+     "match_percentage": 42
     }
    ],
    "category": "Politics & Government"
   },
   {
-   "title": "Man, 19, killed in mall shooting that triggered Indiana University emergency alert",
-   "link": "https://www.foxnews.com/us/man-19-killed-mall-shooting-triggered-indiana-university-emergency-alert",
+   "title": "Town's entire police force resigns after 70-year-old woman tasered in traffic stop",
+   "link": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
    "tags": [
-    "Middle East",
     "Criminal Justice & Policing",
-    "History & Historical Scholarship"
+    "Immigration Law & Policy",
+    "Transportation Engineering & Urban Mobility"
    ],
    "sources": [
-    "Fox News",
+    "BBC",
     "The Guardian",
     "The New York Times"
    ],
    "source_count": 3,
    "experts": [
-    {
-     "name": "Dailey, Stephanie",
-     "title": "Assistant Professor of Education",
-     "college": "Ed & Human Development",
-     "credentials": "EdD",
-     "tier": "Primary",
-     "email": "sdailey@gmu.edu",
-     "profile_url": "https://cehd.gmu.edu/people/faculty/sdailey/",
-     "match_percentage": 48
-    },
-    {
-     "name": "Gill, Charlotte",
-     "title": "Associate Professor",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": "cgill9@gmu.edu",
-     "profile_url": "https://cls.gmu.edu/people/cgill9",
-     "match_percentage": 48
-    },
-    {
-     "name": "Ray, Abhishek",
-     "title": "Assistant Professor of Information Systems and Operations Management. B. Tech 2007",
-     "college": "Business",
-     "credentials": "MBA, MS, PhD",
-     "tier": "Primary",
-     "email": "aray8@gmu.edu",
-     "profile_url": "https://business.gmu.edu/profiles/aray8",
-     "match_percentage": 39
-    },
-    {
-     "name": "Lum, Cynthia",
-     "title": "Distinguished University Professor",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MS, PhD",
-     "tier": "Primary",
-     "email": "clum@gmu.edu",
-     "profile_url": "https://cls.gmu.edu/people/clum",
-     "match_percentage": 39
-    },
     {
      "name": "Ramsdell, Justin",
      "title": "Associate Chair for Undergraduate Education",
@@ -204,78 +96,166 @@
      "tier": "Primary",
      "email": "jramsde2@gmu.edu",
      "profile_url": "https://psychology.gmu.edu/people/jramsde2",
+     "match_percentage": 57
+    },
+    {
+     "name": "Romano, Arthur",
+     "title": "Associate Professor of Conflict Analysis and Resolution",
+     "college": "Peace & Conflict",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "aromano7@gmu.edu",
+     "profile_url": "https://carterschool.gmu.edu/profiles/aromano7",
+     "match_percentage": 48
+    },
+    {
+     "name": "Shelley, Louise I.",
+     "title": "Distinguished University Professor Emerita, and Omer L. and Nancy Hirst Chair Emerita",
+     "college": "Policy & Gov",
+     "credentials": null,
+     "tier": "Primary",
+     "email": null,
+     "profile_url": null,
+     "match_percentage": 48
+    },
+    {
+     "name": "Udell, Gwen",
+     "title": "Professor of Practice",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MS",
+     "tier": "Primary",
+     "email": "gudell@gmu.edu",
+     "profile_url": "https://cls.gmu.edu/people/gudell",
+     "match_percentage": 39
+    },
+    {
+     "name": "Foudray, Chelsea",
+     "title": "Postdoctoral Fellow, Criminology, Law and Society",
+     "college": "Humanities & Social Sciences",
+     "credentials": "MA, PhD",
+     "tier": "Primary",
+     "email": "mvandijk@gmu.edu",
+     "profile_url": "https://cls.gmu.edu/people/mvandijk",
      "match_percentage": 39
     }
    ],
-   "category": "Foreign Policy & Security"
+   "category": "Politics & Government"
   },
   {
-   "title": "Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died",
-   "link": "https://www.npr.org/2026/12/13/nx-s1-105577/lee-majors-six-million-dollar-man-actor-died",
+   "title": "Warren Buffett\u2019s will reveals massive gifts to family and longtime Berkshire Hathaway workers",
+   "link": "https://www.foxnews.com/us/warren-buffetts-reveals-massive-gifts-family-longtime-berkshire-hathaway-workers",
    "tags": [
-    "Film",
-    "TV & Media Studies",
-    "History & Historical Scholarship"
+    "State & Local Government",
+    "Nonprofit Sector & Philanthropy"
    ],
    "sources": [
     "BBC",
-    "NPR",
-    "The Guardian"
+    "Fox News",
+    "The Guardian",
+    "The New York Times"
    ],
-   "source_count": 3,
+   "source_count": 4,
    "experts": [
     {
-     "name": "Fuchs, Cynthia",
-     "title": "Professor",
-     "college": "Visual & Performance Art",
+     "name": "Holton, Anne",
+     "title": "Professor of Education",
+     "college": "Ed & Human Development",
+     "credentials": "JD",
+     "tier": "Primary",
+     "email": "aholton2@gmu.edu",
+     "profile_url": "https://cehd.gmu.edu/people/faculty/aholton2/",
+     "match_percentage": 50
+    },
+    {
+     "name": "Kim, Mirae",
+     "title": "Associate Professor and Director",
+     "college": "Policy & Gov",
      "credentials": "BA, MA, PhD",
      "tier": "Primary",
      "email": null,
-     "profile_url": "https://cvpa.gmu.edu/profiles/cfuchs",
-     "match_percentage": 70
+     "profile_url": "https://schar.gmu.edu/profiles/mkim216",
+     "match_percentage": 41
     },
     {
-     "name": "Chesler, G.",
-     "title": "Professor, Film and Video Studies (affiliate faculty, Women and Gender Studies)",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MFA",
+     "name": "McAuliffe, Terence",
+     "title": "Distinguished Visiting Professor of Practice",
+     "college": "Policy & Gov",
+     "credentials": "BA, JD",
      "tier": "Primary",
-     "email": "gchesler@gmu.edu",
-     "profile_url": "https://wmst.gmu.edu/people/gchesler",
-     "match_percentage": 61
+     "email": null,
+     "profile_url": "https://schar.gmu.edu/profiles/mcauliffe",
+     "match_percentage": 41
     },
     {
-     "name": "Greenberg, Nathaniel",
-     "title": "Associate Professor of Arabic",
-     "college": "Humanities & Social Sciences",
+     "name": "Rehr, David",
+     "title": "Professor of Public Policy",
+     "college": "Policy & Gov",
+     "credentials": null,
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://schar.gmu.edu/profiles/drehr",
+     "match_percentage": 41
+    },
+    {
+     "name": "Rozell, Mark",
+     "title": "Dean and Professor of Public Policy; Ruth D. Hazel and John T. Hazel",
+     "college": "Policy & Gov",
      "credentials": "BA, MA, PhD",
      "tier": "Primary",
-     "email": "ngreenbe@gmu.edu",
-     "profile_url": "https://mcl.gmu.edu/people/ngreenbe",
-     "match_percentage": 52
-    },
-    {
-     "name": "Landsberg, Alison",
-     "title": "Professor",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": "alandsb1@gmu.edu",
-     "profile_url": "https://historyarthistory.gmu.edu/people/alandsb1",
-     "match_percentage": 52
-    },
-    {
-     "name": "Monea, Alexander",
-     "title": "Associate Professor of Digital Humanities",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": "amonea@gmu.edu",
-     "profile_url": "https://english.gmu.edu/people/amonea",
-     "match_percentage": 52
+     "email": null,
+     "profile_url": "https://schar.gmu.edu/profiles/mrozell",
+     "match_percentage": 32
     }
    ],
-   "category": "Arts, Media & Culture"
+   "category": "Politics & Government"
+  },
+  {
+   "title": "Jensen Huang, Nvidia\u2019s C.E.O., Won\u2019t Be Among the Billionaires at the G20 Dinner Hosted by Trump",
+   "link": "https://www.nytimes.com/2026/12/14/us/politics/g20-summit-dinner-jensen-huang-trump.html",
+   "tags": [
+    "Alliances & Multilateralism"
+   ],
+   "sources": [
+    "BBC",
+    "Fox News",
+    "NPR",
+    "The Guardian",
+    "The New York Times"
+   ],
+   "source_count": 5,
+   "experts": [
+    {
+     "name": "Hieb, Michael",
+     "title": "Research Associate Professor",
+     "college": "Engineering & Computing",
+     "credentials": "PhD",
+     "tier": "Secondary",
+     "email": "mhieb@gmu.edu",
+     "profile_url": "https://cec.gmu.edu/profiles/mhieb",
+     "match_percentage": 65
+    },
+    {
+     "name": "Lochard, Itamara",
+     "title": "Director of Cyber Policy Studies",
+     "college": "Engineering & Computing",
+     "credentials": "BS, PhD",
+     "tier": "Secondary",
+     "email": "ilochard@gmu.edu",
+     "profile_url": "https://cec.gmu.edu/profiles/ilochard",
+     "match_percentage": 65
+    },
+    {
+     "name": "Unruh, Gregory C.",
+     "title": "Associate Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BS, MA, PhD",
+     "tier": "Secondary",
+     "email": "gunruh@gmu.edu",
+     "profile_url": "https://integrative.gmu.edu/people/gunruh",
+     "match_percentage": 65
+    }
+   ],
+   "category": "Foreign Policy & Security"
   }
  ]
 }
