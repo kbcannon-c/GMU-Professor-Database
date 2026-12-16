@@ -1,153 +1,16 @@
 {
- "generated_at": "2026-12-16T04:56:37.704338+00:00",
- "headline_count": 5,
- "summary": "5 stories today, led by coverage of Politics & Government, Foreign Policy & Security, and Health & Science.",
+ "generated_at": "2026-12-16T20:09:59.053669+00:00",
+ "headline_count": 4,
+ "summary": "4 stories today, led by coverage of Politics & Government and Foreign Policy & Security.",
  "items": [
   {
-   "title": "President Trump declares America 'undisputed leader of the world' as G20 summit concludes",
-   "link": "https://www.foxnews.com/politics/trump-declares-america-undisputed-leader-world-g20-summit-concludes",
+   "title": "US justice department accuses major banks of \u2018debanking\u2019 Trump and businesses aligned with president \u2013 live",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
    "tags": [
-    "Alliances & Multilateralism",
-    "Presidency & Executive Branch",
-    "Political Polarization & Extremism",
-    "Tariffs & Globalization"
-   ],
-   "sources": [
-    "BBC",
-    "Fox News",
-    "NPR",
-    "The Guardian",
-    "The New York Times"
-   ],
-   "source_count": 5,
-   "experts": [
-    {
-     "name": "Boudreaux, Donald J.",
-     "title": "Professor",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MA, PhD, JD",
-     "tier": "Primary",
-     "email": "dboudrea@gmu.edu",
-     "profile_url": "https://economics.gmu.edu/people/dboudrea",
-     "match_percentage": 51
-    },
-    {
-     "name": "Dueck, Colin",
-     "title": "Professor",
-     "college": "Policy & Gov",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": "https://schar.gmu.edu/profiles/cdueck",
-     "match_percentage": 34
-    },
-    {
-     "name": "Buckley, Francis",
-     "title": "George Mason University Foundation Professor of Law",
-     "college": "Law",
-     "credentials": "BA, LLB, LLM",
-     "tier": "Primary",
-     "email": "fbuckley@gmu.edu",
-     "profile_url": "https://law.gmu.edu/directory/profiles/buckley_francis",
-     "match_percentage": 25
-    },
-    {
-     "name": "Jaffer, Jamil",
-     "title": "Assistant Professor of Law; Founder and Executive Director",
-     "college": "Law",
-     "credentials": "BA, JD, MA",
-     "tier": "Primary",
-     "email": "jjaffer@gmu.edu",
-     "profile_url": "https://law.gmu.edu/directory/profiles/jaffer_jamil_n",
-     "match_percentage": 25
-    },
-    {
-     "name": "Korostelina, Karina",
-     "title": "Professor",
-     "college": "Peace & Conflict",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": "ckoroste@gmu.edu",
-     "profile_url": "https://carterschool.gmu.edu/profiles/ckoroste",
-     "match_percentage": 25
-    }
-   ],
-   "category": "Foreign Policy & Security"
-  },
-  {
-   "title": "San Francisco police release video of educator shot dead by off-duty CBP officer",
-   "link": "https://www.theguardian.com/us-news/2026/dec/15/san-francisco-cbp-shooting-educator-killed",
-   "tags": [
+    "Elections & Voting",
     "State & Local Government",
-    "Criminal Justice & Policing",
-    "Immigration Law & Policy"
-   ],
-   "sources": [
-    "BBC",
-    "The Guardian",
-    "The New York Times"
-   ],
-   "source_count": 3,
-   "experts": [
-    {
-     "name": "Dailey, Stephanie",
-     "title": "Assistant Professor of Education",
-     "college": "Ed & Human Development",
-     "credentials": "EdD",
-     "tier": "Primary",
-     "email": "sdailey@gmu.edu",
-     "profile_url": "https://cehd.gmu.edu/people/faculty/sdailey/",
-     "match_percentage": 39
-    },
-    {
-     "name": "Gill, Charlotte",
-     "title": "Associate Professor",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": "cgill9@gmu.edu",
-     "profile_url": "https://cls.gmu.edu/people/cgill9",
-     "match_percentage": 39
-    },
-    {
-     "name": "Viano, Samantha",
-     "title": "Associate Professor of Education",
-     "college": "Ed & Human Development",
-     "credentials": "PhD",
-     "tier": "Primary",
-     "email": "sviano@gmu.edu",
-     "profile_url": "https://cehd.gmu.edu/people/faculty/sviano/",
-     "match_percentage": 30
-    },
-    {
-     "name": "Lum, Cynthia",
-     "title": "Distinguished University Professor",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MS, PhD",
-     "tier": "Primary",
-     "email": "clum@gmu.edu",
-     "profile_url": "https://cls.gmu.edu/people/clum",
-     "match_percentage": 30
-    },
-    {
-     "name": "Udell, Gwen",
-     "title": "Professor of Practice",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MS",
-     "tier": "Primary",
-     "email": "gudell@gmu.edu",
-     "profile_url": "https://cls.gmu.edu/people/gudell",
-     "match_percentage": 30
-    }
-   ],
-   "category": "Politics & Government"
-  },
-  {
-   "title": "Left for dead, Protect College Sports Act passes house vote and sets up Senate showdown as the clock ticks",
-   "link": "https://www.foxnews.com/outkick-sports/left-dead-protect-college-sports-act-passes-house-vote-sets-senate-showdown-clock-ticks",
-   "tags": [
-    "Congress & Legislation",
-    "Presidency & Executive Branch"
+    "Supreme Court & Constitutional Law",
+    "Criminal Justice & Policing"
    ],
    "sources": [
     "Fox News",
@@ -156,36 +19,6 @@
    ],
    "source_count": 3,
    "experts": [
-    {
-     "name": "Jaffer, Jamil",
-     "title": "Assistant Professor of Law; Founder and Executive Director",
-     "college": "Law",
-     "credentials": "BA, JD, MA",
-     "tier": "Primary",
-     "email": "jjaffer@gmu.edu",
-     "profile_url": "https://law.gmu.edu/directory/profiles/jaffer_jamil_n",
-     "match_percentage": 65
-    },
-    {
-     "name": "Buckley, Francis",
-     "title": "George Mason University Foundation Professor of Law",
-     "college": "Law",
-     "credentials": "BA, LLB, LLM",
-     "tier": "Primary",
-     "email": "fbuckley@gmu.edu",
-     "profile_url": "https://law.gmu.edu/directory/profiles/buckley_francis",
-     "match_percentage": 50
-    },
-    {
-     "name": "Dueck, Colin",
-     "title": "Professor",
-     "college": "Policy & Gov",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": "https://schar.gmu.edu/profiles/cdueck",
-     "match_percentage": 41
-    },
     {
      "name": "Rozell, Mark",
      "title": "Dean and Professor of Public Policy; Ruth D. Hazel and John T. Hazel",
@@ -194,92 +27,127 @@
      "tier": "Primary",
      "email": null,
      "profile_url": "https://schar.gmu.edu/profiles/mrozell",
-     "match_percentage": 41
+     "match_percentage": 54
     },
     {
-     "name": "Luther, Robert",
-     "title": "Distinguished Professor of Law",
+     "name": "Pilloff, Steven",
+     "title": "Instructional Professor of Finance",
+     "college": "Business",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "spilloff@gmu.edu",
+     "profile_url": "https://business.gmu.edu/profiles/spilloff",
+     "match_percentage": 44
+    },
+    {
+     "name": "Dorpenyo, Isidore",
+     "title": "Associate Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MS, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": null,
+     "match_percentage": 44
+    },
+    {
+     "name": "Rupp, Deborah",
+     "title": "Professor of Psychology",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "drupp2@gmu.edu",
+     "profile_url": "https://psychology.gmu.edu/people/drupp2",
+     "match_percentage": 44
+    },
+    {
+     "name": "Buckley, Francis",
+     "title": "George Mason University Foundation Professor of Law",
      "college": "Law",
-     "credentials": "BA, JD",
-     "tier": "Secondary",
-     "email": "rluther@gmu.edu",
-     "profile_url": "https://law.gmu.edu/directory/profiles/luther_robert_iii",
-     "match_percentage": 65
+     "credentials": "BA, LLB, LLM",
+     "tier": "Primary",
+     "email": "fbuckley@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/buckley_francis",
+     "match_percentage": 44
     }
    ],
    "category": "Politics & Government"
   },
   {
-   "title": "Food and Drug Administration approves first blood-draw cancer-screening test",
-   "link": "https://www.theguardian.com/us-news/2026/dec/15/blood-cancer-screening-fda",
+   "title": "Trump is worse than just a war hawk. He is a \u2018phantom dove\u2019 | Stephen Wertheim",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/16/trump-foreign-policy-wars",
    "tags": [
-    "Healthcare Policy & Insurance"
+    "Middle East",
+    "Defense & Military Policy",
+    "Congress & Legislation",
+    "Presidency & Executive Branch"
    ],
    "sources": [
     "Ars Technica",
+    "BBC",
     "The Guardian",
     "The New York Times"
    ],
-   "source_count": 3,
+   "source_count": 4,
    "experts": [
     {
-     "name": "Greenwood, Brad",
-     "title": "Professor of Information Systems and Operations Management",
-     "college": "Business",
-     "credentials": "BS, MBA, PhD",
+     "name": "Buckley, Francis",
+     "title": "George Mason University Foundation Professor of Law",
+     "college": "Law",
+     "credentials": "BA, LLB, LLM",
      "tier": "Primary",
-     "email": null,
-     "profile_url": null,
-     "match_percentage": 91
+     "email": "fbuckley@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/buckley_francis",
+     "match_percentage": 46
     },
     {
-     "name": "Rosenberger, William F.",
-     "title": "Professor",
-     "college": "Engineering & Computing",
-     "credentials": "BA, PhD",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": "https://cec.gmu.edu/profiles/wrosenbe",
-     "match_percentage": 91
-    },
-    {
-     "name": "Vidyashankar, Anand",
-     "title": "Professor",
-     "college": "Engineering & Computing",
-     "credentials": "PhD",
-     "tier": "Primary",
-     "email": "avidyash@gmu.edu",
-     "profile_url": "https://cec.gmu.edu/profiles/avidyash",
-     "match_percentage": 91
-    },
-    {
-     "name": "Koizumi, Naoru",
-     "title": "Professor of Public Policy and Associate Dean for Research and Grants",
-     "college": "Policy & Gov",
+     "name": "Gopin, Marc",
+     "title": "James H. Laue Professor of World Religions",
+     "college": "Peace & Conflict",
      "credentials": "BA, MA, PhD",
      "tier": "Primary",
-     "email": null,
-     "profile_url": "https://schar.gmu.edu/profiles/nkoizumi",
-     "match_percentage": 91
+     "email": "mgopin@gmu.edu",
+     "profile_url": "https://carterschool.gmu.edu/profiles/mgopin",
+     "match_percentage": 46
     },
     {
-     "name": "Uzuner, Ozlem",
-     "title": "Chair and Professor",
-     "college": "Engineering & Computing",
-     "credentials": "BS, MS, PhD",
+     "name": "Amr, Hady",
+     "title": "Affiliate Faculty, the Carter School for Peace and Conflict Resolution, and the Schar School of Policy and Government",
+     "college": "Peace & Conflict",
+     "credentials": null,
      "tier": "Primary",
      "email": null,
-     "profile_url": null,
-     "match_percentage": 82
+     "profile_url": "https://carterschool.gmu.edu/profiles/hamr",
+     "match_percentage": 46
+    },
+    {
+     "name": "Amireh, Amal",
+     "title": "Associate Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "aamireh@gmu.edu",
+     "profile_url": "https://english.gmu.edu/people/aamireh",
+     "match_percentage": 37
+    },
+    {
+     "name": "Avruch, Kevin",
+     "title": "Professor Emeritus of Anthropology and Henry Hart Rice Professor of Conflict Resolution Emeritus",
+     "college": "Peace & Conflict",
+     "credentials": null,
+     "tier": "Primary",
+     "email": "kavruch@gmu.edu",
+     "profile_url": "https://carterschool.gmu.edu/profiles/kavruch-0",
+     "match_percentage": 37
     }
    ],
-   "category": "Health & Science"
+   "category": "Foreign Policy & Security"
   },
   {
-   "title": "Two LaGuardia airport controllers fired for leaving work early on night of deadly plane smash",
-   "link": "https://www.theguardian.com/us-news/2026/dec/16/laguardia-airport-controllers-fired-leaving-work-early-deadly-air-canada-crash",
+   "title": "Supreme court to review $83m verdict that Trump defamed E Jean Carroll",
+   "link": "https://www.theguardian.com/us-news/2026/dec/16/e-jean-carroll-supreme-court-trump-review",
    "tags": [
-    "Transportation Engineering & Urban Mobility"
+    "Supreme Court & Constitutional Law",
+    "Labor Market & Employment"
    ],
    "sources": [
     "BBC",
@@ -289,17 +157,123 @@
    "source_count": 3,
    "experts": [
     {
-     "name": "Venigalla, Mohan M.",
-     "title": "Professor",
-     "college": "Engineering & Computing",
-     "credentials": "BTech, MS, PhD",
+     "name": "Rupp, Deborah",
+     "title": "Professor of Psychology",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "drupp2@gmu.edu",
+     "profile_url": "https://psychology.gmu.edu/people/drupp2",
+     "match_percentage": 100
+    },
+    {
+     "name": "Wooten, Courtney",
+     "title": "Associate Professor and English Composition Director",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "cwooten3@gmu.edu",
+     "profile_url": "https://english.gmu.edu/people/cwooten3",
+     "match_percentage": 50
+    },
+    {
+     "name": "Weinberger, Lael",
+     "title": "Assistant Professor of Law",
+     "college": "Law",
+     "credentials": "PhD, JD",
+     "tier": "Primary",
+     "email": "lweinber@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/weinberger_lael",
+     "match_percentage": 50
+    },
+    {
+     "name": "Ahmad, Afra",
+     "title": "Term Associate Professor of Psychology and Director of the MPS Program",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "aahmad14@gmu.edu",
+     "profile_url": "https://psychology.gmu.edu/people/aahmad14",
+     "match_percentage": 41
+    },
+    {
+     "name": "Poapst, Jackie",
+     "title": "Warren D. Decker Director of Debate",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BS, MA, PhD",
+     "tier": "Primary",
+     "email": "jpoapst@gmu.edu",
+     "profile_url": "https://communication.gmu.edu/people/jpoapst",
+     "match_percentage": 41
+    }
+   ],
+   "category": "Politics & Government"
+  },
+  {
+   "title": "Federal Agent Charged With Murder in Alex Pretti Shooting: 5 Takeaways From the Case",
+   "link": "https://www.nytimes.com/2026/12/15/us/pretti-shooting-minnesota-jesus-ochoa-charges.html",
+   "tags": [
+    "Immigration Law & Policy"
+   ],
+   "sources": [
+    "NPR",
+    "The Guardian",
+    "The New York Times"
+   ],
+   "source_count": 3,
+   "experts": [
+    {
+     "name": "Somin, Ilya",
+     "title": "Professor of Law, Antonin Scalia Law School; B. Kenneth Simon Chair in Constitutional Studies at the Cato Institute; University Affiliate, Schar School of Policy and Government",
+     "college": "Policy & Gov",
+     "credentials": null,
+     "tier": "Primary",
+     "email": "isomin@gmu.edu",
+     "profile_url": "https://schar.gmu.edu/profiles/isomin",
+     "match_percentage": 74
+    },
+    {
+     "name": "Balakian, Sophia",
+     "title": "Assistant Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, PhD",
+     "tier": "Primary",
+     "email": "sbalakia@gmu.edu",
+     "profile_url": "https://integrative.gmu.edu/people/sbalakia",
+     "match_percentage": 65
+    },
+    {
+     "name": "Buckley, Francis",
+     "title": "George Mason University Foundation Professor of Law",
+     "college": "Law",
+     "credentials": "BA, LLB, LLM",
+     "tier": "Primary",
+     "email": "fbuckley@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/buckley_francis",
+     "match_percentage": 65
+    },
+    {
+     "name": "Goldstein, Brian",
+     "title": "Partner/Owner, GG Arts Law",
+     "college": "Visual & Performance Art",
+     "credentials": null,
      "tier": "Primary",
      "email": null,
-     "profile_url": "https://cec.gmu.edu/profiles/mvenigal",
+     "profile_url": "https://cvpa.gmu.edu/profiles/bgoldstei",
+     "match_percentage": 65
+    },
+    {
+     "name": "Somin, Ilya",
+     "title": "Professor of Law",
+     "college": "Law",
+     "credentials": "BA, MA, JD",
+     "tier": "Secondary",
+     "email": "isomin@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/somin_ilya",
      "match_percentage": 74
     }
    ],
-   "category": "Technology"
+   "category": "Politics & Government"
   }
  ]
 }
