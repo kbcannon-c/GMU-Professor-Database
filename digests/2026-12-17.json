@@ -1,0 +1,79 @@
+{
+ "generated_at": "2026-12-17T17:04:48.939456+00:00",
+ "headline_count": 1,
+ "summary": "1 story today, led by coverage of Politics & Government.",
+ "items": [
+  {
+   "title": "Howard Lutnick says suspected Chinese spy could soon be indicted but Nvidia chief shouldn\u2019t face charges \u2013 live",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/17/howard-lutnick-commerce-secretary-senate-testimony-nvidia-latest-updates",
+   "tags": [
+    "Congress & Legislation",
+    "Consumer Finance & Banking",
+    "China & U.S.-China Relations"
+   ],
+   "sources": [
+    "Ars Technica",
+    "BBC",
+    "Fox News",
+    "MIT Technology Review",
+    "NPR",
+    "The Guardian",
+    "The New York Times"
+   ],
+   "source_count": 7,
+   "experts": [
+    {
+     "name": "Jaffer, Jamil",
+     "title": "Assistant Professor of Law; Founder and Executive Director",
+     "college": "Law",
+     "credentials": "BA, JD, MA",
+     "tier": "Primary",
+     "email": "jjaffer@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/jaffer_jamil_n",
+     "match_percentage": 48
+    },
+    {
+     "name": "Luo, Liang",
+     "title": "Chair",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "lluo5@gmu.edu",
+     "profile_url": "https://mcl.gmu.edu/people/lluo5",
+     "match_percentage": 39
+    },
+    {
+     "name": "Zhang, Ketian",
+     "title": "Associate Professor",
+     "college": "Policy & Gov",
+     "credentials": "BA, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://schar.gmu.edu/profiles/kzhang20",
+     "match_percentage": 39
+    },
+    {
+     "name": "Gao, Lei",
+     "title": "Associate Professor of Finance",
+     "college": "Business",
+     "credentials": "BS, MS, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": null,
+     "match_percentage": 30
+    },
+    {
+     "name": "Pilloff, Steven",
+     "title": "Instructional Professor of Finance",
+     "college": "Business",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "spilloff@gmu.edu",
+     "profile_url": "https://business.gmu.edu/profiles/spilloff",
+     "match_percentage": 30
+    }
+   ],
+   "category": "Politics & Government"
+  }
+ ]
+}
