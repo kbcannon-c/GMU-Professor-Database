@@ -1,0 +1,141 @@
+{
+ "generated_at": "2026-12-19T15:41:16.726341+00:00",
+ "headline_count": 2,
+ "summary": "2 stories today, led by coverage of Politics & Government.",
+ "items": [
+  {
+   "title": "The Guardian view on the Epstein files: a defeat for Trump \u2013 but more importantly, a victory for survivors | Editorial",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/18/the-guardian-view-on-the-epstein-files-a-defeat-for-trump-but-more-importantly-a-victory-for-survivors",
+   "tags": [
+    "Congress & Legislation",
+    "Criminal Justice & Policing"
+   ],
+   "sources": [
+    "NPR",
+    "The Guardian",
+    "The New York Times"
+   ],
+   "source_count": 3,
+   "experts": [
+    {
+     "name": "Muhlhausen, David",
+     "title": "Adjunct Faculty; Research Fellow in Empirical Policy Analysis, The Heritage Foundation",
+     "college": "Policy & Gov",
+     "credentials": null,
+     "tier": "Primary",
+     "email": "dmuhlhau@gmu.edu",
+     "profile_url": "https://schar.gmu.edu/profiles/dmuhlhau",
+     "match_percentage": 59
+    },
+    {
+     "name": "Ray, Abhishek",
+     "title": "Assistant Professor of Information Systems and Operations Management. B. Tech 2007",
+     "college": "Business",
+     "credentials": "MBA, MS, PhD",
+     "tier": "Primary",
+     "email": "aray8@gmu.edu",
+     "profile_url": "https://business.gmu.edu/profiles/aray8",
+     "match_percentage": 50
+    },
+    {
+     "name": "Gill, Charlotte",
+     "title": "Associate Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "cgill9@gmu.edu",
+     "profile_url": "https://cls.gmu.edu/people/cgill9",
+     "match_percentage": 50
+    },
+    {
+     "name": "Lum, Cynthia",
+     "title": "Distinguished University Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MS, PhD",
+     "tier": "Primary",
+     "email": "clum@gmu.edu",
+     "profile_url": "https://cls.gmu.edu/people/clum",
+     "match_percentage": 50
+    },
+    {
+     "name": "Ramsdell, Justin",
+     "title": "Associate Chair for Undergraduate Education",
+     "college": "Humanities & Social Sciences",
+     "credentials": "Professor of Psychology",
+     "tier": "Primary",
+     "email": "jramsde2@gmu.edu",
+     "profile_url": "https://psychology.gmu.edu/people/jramsde2",
+     "match_percentage": 50
+    }
+   ],
+   "category": "Politics & Government"
+  },
+  {
+   "title": "MLB is ditching Pride-themed uniforms and caps \u2014 and there's nothing homophobic about it: Matt Calkins",
+   "link": "https://www.foxnews.com/outkick-sports/mlb-ditching-pride-themed-uniforms-caps-nothing-homophobic-matt-calkins",
+   "tags": [
+    "Civil Rights & Discrimination",
+    "Religion & Society"
+   ],
+   "sources": [
+    "Fox News",
+    "NPR",
+    "The Guardian"
+   ],
+   "source_count": 3,
+   "experts": [
+    {
+     "name": "Burt, Jo-Marie",
+     "title": "Associate Professor",
+     "college": "Policy & Gov",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "jmburt@gmu.edu",
+     "profile_url": "https://schar.gmu.edu/profiles/jmburt",
+     "match_percentage": 68
+    },
+    {
+     "name": "Chavis, Jr. Charles L.",
+     "title": "Assistant Professor of Conflict Resolution and History",
+     "college": "Peace & Conflict",
+     "credentials": "BA, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://carterschool.gmu.edu/profiles/cchavis2",
+     "match_percentage": 59
+    },
+    {
+     "name": "Dale, John G.",
+     "title": "Associate Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "jdale@gmu.edu",
+     "profile_url": "https://soan.gmu.edu/people/jdale",
+     "match_percentage": 50
+    },
+    {
+     "name": "Chen, Cher Weixia",
+     "title": "Professor, School of Integrative Studies",
+     "college": "Humanities & Social Sciences",
+     "credentials": "MA, LLM, PhD, LLB",
+     "tier": "Primary",
+     "email": "wchen12@gmu.edu",
+     "profile_url": "https://integrative.gmu.edu/people/wchen12",
+     "match_percentage": 50
+    },
+    {
+     "name": "Gao, Lei",
+     "title": "Associate Professor of Finance",
+     "college": "Business",
+     "credentials": "BS, MS, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": null,
+     "match_percentage": 41
+    }
+   ],
+   "category": "Politics & Government"
+  }
+ ]
+}

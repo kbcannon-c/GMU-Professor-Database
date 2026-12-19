@@ -1,157 +1,14 @@
 {
- "generated_at": "2026-12-18T16:37:38.038150+00:00",
- "headline_count": 3,
- "summary": "3 stories today, led by coverage of Politics & Government.",
+ "generated_at": "2026-12-19T15:41:16.726341+00:00",
+ "headline_count": 2,
+ "summary": "2 stories today, led by coverage of Politics & Government.",
  "items": [
   {
-   "title": "First Thing: Trump humiliated as Congress overrides Epstein files veto, with DoJ threatening legal response",
-   "link": "https://www.theguardian.com/us-news/2026/dec/18/first-thing-trump-humiliated-as-congress-overrides-epstein-files-veto-with-doj-threatening-legal-response",
+   "title": "The Guardian view on the Epstein files: a defeat for Trump \u2013 but more importantly, a victory for survivors | Editorial",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/18/the-guardian-view-on-the-epstein-files-a-defeat-for-trump-but-more-importantly-a-victory-for-survivors",
    "tags": [
     "Congress & Legislation",
-    "Supreme Court & Constitutional Law",
-    "Elections & Voting",
-    "Presidency & Executive Branch"
-   ],
-   "sources": [
-    "BBC",
-    "Fox News",
-    "NPR",
-    "The Guardian",
-    "The New York Times"
-   ],
-   "source_count": 5,
-   "experts": [
-    {
-     "name": "Buckley, Francis",
-     "title": "George Mason University Foundation Professor of Law",
-     "college": "Law",
-     "credentials": "BA, LLB, LLM",
-     "tier": "Primary",
-     "email": "fbuckley@gmu.edu",
-     "profile_url": "https://law.gmu.edu/directory/profiles/buckley_francis",
-     "match_percentage": 42
-    },
-    {
-     "name": "Muhlhausen, David",
-     "title": "Adjunct Faculty; Research Fellow in Empirical Policy Analysis, The Heritage Foundation",
-     "college": "Policy & Gov",
-     "credentials": null,
-     "tier": "Primary",
-     "email": "dmuhlhau@gmu.edu",
-     "profile_url": "https://schar.gmu.edu/profiles/dmuhlhau",
-     "match_percentage": 42
-    },
-    {
-     "name": "Rozell, Mark",
-     "title": "Dean and Professor of Public Policy; Ruth D. Hazel and John T. Hazel",
-     "college": "Policy & Gov",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": "https://schar.gmu.edu/profiles/mrozell",
-     "match_percentage": 41
-    },
-    {
-     "name": "Chang, Michael G.",
-     "title": "Associate Professor",
-     "college": "Humanities & Social Sciences",
-     "credentials": "AB, PhD",
-     "tier": "Primary",
-     "email": "mchang5@gmu.edu",
-     "profile_url": "https://historyarthistory.gmu.edu/people/mchang5",
-     "match_percentage": 33
-    },
-    {
-     "name": "Geloso, Vincent J.",
-     "title": "Assistant Professor",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BS, MA, PhD",
-     "tier": "Primary",
-     "email": "vgeloso@gmu.edu",
-     "profile_url": "https://economics.gmu.edu/people/vgeloso",
-     "match_percentage": 33
-    }
-   ],
-   "category": "Politics & Government"
-  },
-  {
-   "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
-   "tags": [
-    "Presidency & Executive Branch",
-    "Congress & Legislation",
-    "Consumer Finance & Banking",
-    "China & U.S.-China Relations"
-   ],
-   "sources": [
-    "BBC",
-    "NPR",
-    "The Guardian",
-    "The New York Times"
-   ],
-   "source_count": 4,
-   "experts": [
-    {
-     "name": "Pilloff, Steven",
-     "title": "Instructional Professor of Finance",
-     "college": "Business",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": "spilloff@gmu.edu",
-     "profile_url": "https://business.gmu.edu/profiles/spilloff",
-     "match_percentage": 46
-    },
-    {
-     "name": "Zhang, Ketian",
-     "title": "Associate Professor",
-     "college": "Policy & Gov",
-     "credentials": "BA, PhD",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": "https://schar.gmu.edu/profiles/kzhang20",
-     "match_percentage": 46
-    },
-    {
-     "name": "Jaffer, Jamil",
-     "title": "Assistant Professor of Law; Founder and Executive Director",
-     "college": "Law",
-     "credentials": "BA, JD, MA",
-     "tier": "Primary",
-     "email": "jjaffer@gmu.edu",
-     "profile_url": "https://law.gmu.edu/directory/profiles/jaffer_jamil_n",
-     "match_percentage": 41
-    },
-    {
-     "name": "Lucia Liu, Huwy-min",
-     "title": "Associate Professor",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": "https://soan.gmu.edu/people/hliu27",
-     "match_percentage": 37
-    },
-    {
-     "name": "Buckley, Francis",
-     "title": "George Mason University Foundation Professor of Law",
-     "college": "Law",
-     "credentials": "BA, LLB, LLM",
-     "tier": "Primary",
-     "email": "fbuckley@gmu.edu",
-     "profile_url": "https://law.gmu.edu/directory/profiles/buckley_francis",
-     "match_percentage": 37
-    }
-   ],
-   "category": "Politics & Government"
-  },
-  {
-   "title": "Trump says he has \u2018nothing to hide\u2019 as Congress overrides veto on release of Epstein files \u2013 US politics live",
-   "link": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
-   "tags": [
-    "Congress & Legislation",
-    "Supreme Court & Constitutional Law",
-    "Criminal Justice & Policing",
-    "Extreme Weather & Natural Disasters"
+    "Criminal Justice & Policing"
    ],
    "sources": [
     "NPR",
@@ -161,34 +18,44 @@
    "source_count": 3,
    "experts": [
     {
-     "name": "Jaffer, Jamil",
-     "title": "Assistant Professor of Law; Founder and Executive Director",
-     "college": "Law",
-     "credentials": "BA, JD, MA",
-     "tier": "Primary",
-     "email": "jjaffer@gmu.edu",
-     "profile_url": "https://law.gmu.edu/directory/profiles/jaffer_jamil_n",
-     "match_percentage": 51
-    },
-    {
-     "name": "Kontorovich, Eugene",
-     "title": "Professor of Law; Executive Director",
-     "college": "Law",
-     "credentials": "BA, JD",
-     "tier": "Primary",
-     "email": "ekontoro@gmu.edu",
-     "profile_url": "https://law.gmu.edu/directory/profiles/kontorovich_eugene",
-     "match_percentage": 51
-    },
-    {
-     "name": "Shelley, Louise I.",
-     "title": "Distinguished University Professor Emerita, and Omer L. and Nancy Hirst Chair Emerita",
+     "name": "Muhlhausen, David",
+     "title": "Adjunct Faculty; Research Fellow in Empirical Policy Analysis, The Heritage Foundation",
      "college": "Policy & Gov",
      "credentials": null,
      "tier": "Primary",
-     "email": null,
-     "profile_url": null,
-     "match_percentage": 51
+     "email": "dmuhlhau@gmu.edu",
+     "profile_url": "https://schar.gmu.edu/profiles/dmuhlhau",
+     "match_percentage": 59
+    },
+    {
+     "name": "Ray, Abhishek",
+     "title": "Assistant Professor of Information Systems and Operations Management. B. Tech 2007",
+     "college": "Business",
+     "credentials": "MBA, MS, PhD",
+     "tier": "Primary",
+     "email": "aray8@gmu.edu",
+     "profile_url": "https://business.gmu.edu/profiles/aray8",
+     "match_percentage": 50
+    },
+    {
+     "name": "Gill, Charlotte",
+     "title": "Associate Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "cgill9@gmu.edu",
+     "profile_url": "https://cls.gmu.edu/people/cgill9",
+     "match_percentage": 50
+    },
+    {
+     "name": "Lum, Cynthia",
+     "title": "Distinguished University Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MS, PhD",
+     "tier": "Primary",
+     "email": "clum@gmu.edu",
+     "profile_url": "https://cls.gmu.edu/people/clum",
+     "match_percentage": 50
     },
     {
      "name": "Ramsdell, Justin",
@@ -198,17 +65,74 @@
      "tier": "Primary",
      "email": "jramsde2@gmu.edu",
      "profile_url": "https://psychology.gmu.edu/people/jramsde2",
-     "match_percentage": 42
+     "match_percentage": 50
+    }
+   ],
+   "category": "Politics & Government"
+  },
+  {
+   "title": "MLB is ditching Pride-themed uniforms and caps \u2014 and there's nothing homophobic about it: Matt Calkins",
+   "link": "https://www.foxnews.com/outkick-sports/mlb-ditching-pride-themed-uniforms-caps-nothing-homophobic-matt-calkins",
+   "tags": [
+    "Civil Rights & Discrimination",
+    "Religion & Society"
+   ],
+   "sources": [
+    "Fox News",
+    "NPR",
+    "The Guardian"
+   ],
+   "source_count": 3,
+   "experts": [
+    {
+     "name": "Burt, Jo-Marie",
+     "title": "Associate Professor",
+     "college": "Policy & Gov",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "jmburt@gmu.edu",
+     "profile_url": "https://schar.gmu.edu/profiles/jmburt",
+     "match_percentage": 68
     },
     {
-     "name": "Weinberger, Lael",
-     "title": "Assistant Professor of Law",
-     "college": "Law",
-     "credentials": "PhD, JD",
+     "name": "Chavis, Jr. Charles L.",
+     "title": "Assistant Professor of Conflict Resolution and History",
+     "college": "Peace & Conflict",
+     "credentials": "BA, PhD",
      "tier": "Primary",
-     "email": "lweinber@gmu.edu",
-     "profile_url": "https://law.gmu.edu/directory/profiles/weinberger_lael",
-     "match_percentage": 42
+     "email": null,
+     "profile_url": "https://carterschool.gmu.edu/profiles/cchavis2",
+     "match_percentage": 59
+    },
+    {
+     "name": "Dale, John G.",
+     "title": "Associate Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "jdale@gmu.edu",
+     "profile_url": "https://soan.gmu.edu/people/jdale",
+     "match_percentage": 50
+    },
+    {
+     "name": "Chen, Cher Weixia",
+     "title": "Professor, School of Integrative Studies",
+     "college": "Humanities & Social Sciences",
+     "credentials": "MA, LLM, PhD, LLB",
+     "tier": "Primary",
+     "email": "wchen12@gmu.edu",
+     "profile_url": "https://integrative.gmu.edu/people/wchen12",
+     "match_percentage": 50
+    },
+    {
+     "name": "Gao, Lei",
+     "title": "Associate Professor of Finance",
+     "college": "Business",
+     "credentials": "BS, MS, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": null,
+     "match_percentage": 41
     }
    ],
    "category": "Politics & Government"
