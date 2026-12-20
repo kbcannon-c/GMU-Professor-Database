@@ -1,14 +1,16 @@
 {
- "generated_at": "2026-12-19T15:41:16.726341+00:00",
- "headline_count": 2,
- "summary": "2 stories today, led by coverage of Politics & Government.",
+ "generated_at": "2026-12-20T15:57:08.724516+00:00",
+ "headline_count": 3,
+ "summary": "3 stories today, led by coverage of Politics & Government.",
  "items": [
   {
-   "title": "The Guardian view on the Epstein files: a defeat for Trump \u2013 but more importantly, a victory for survivors | Editorial",
-   "link": "https://www.theguardian.com/commentisfree/2026/dec/18/the-guardian-view-on-the-epstein-files-a-defeat-for-trump-but-more-importantly-a-victory-for-survivors",
+   "title": "Rubio says Somali refugees in US without permanent residence status can be deported",
+   "link": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
    "tags": [
-    "Congress & Legislation",
-    "Criminal Justice & Policing"
+    "Immigration Law & Policy",
+    "Presidency & Executive Branch",
+    "Terrorism & Counterterrorism",
+    "Immigration & Demographics"
    ],
    "sources": [
     "NPR",
@@ -18,6 +20,93 @@
    "source_count": 3,
    "experts": [
     {
+     "name": "Buckley, Francis",
+     "title": "George Mason University Foundation Professor of Law",
+     "college": "Law",
+     "credentials": "BA, LLB, LLM",
+     "tier": "Primary",
+     "email": "fbuckley@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/buckley_francis",
+     "match_percentage": 59
+    },
+    {
+     "name": "Balakian, Sophia",
+     "title": "Assistant Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, PhD",
+     "tier": "Primary",
+     "email": "sbalakia@gmu.edu",
+     "profile_url": "https://integrative.gmu.edu/people/sbalakia",
+     "match_percentage": 50
+    },
+    {
+     "name": "Rozell, Mark",
+     "title": "Dean and Professor of Public Policy; Ruth D. Hazel and John T. Hazel",
+     "college": "Policy & Gov",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://schar.gmu.edu/profiles/mrozell",
+     "match_percentage": 42
+    },
+    {
+     "name": "Jaffer, Jamil",
+     "title": "Assistant Professor of Law; Founder and Executive Director",
+     "college": "Law",
+     "credentials": "BA, JD, MA",
+     "tier": "Primary",
+     "email": "jjaffer@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/jaffer_jamil_n",
+     "match_percentage": 41
+    },
+    {
+     "name": "Lattanzi Shutika, Debra L.",
+     "title": "Associate Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BSN, MA, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://english.gmu.edu/people/dshutika",
+     "match_percentage": 34
+    }
+   ],
+   "category": "Politics & Government"
+  },
+  {
+   "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+   "link": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
+   "tags": [
+    "Congress & Legislation",
+    "Elections & Voting"
+   ],
+   "sources": [
+    "NPR",
+    "The Guardian",
+    "The New York Times"
+   ],
+   "source_count": 3,
+   "experts": [
+    {
+     "name": "Martinelli, Cesar",
+     "title": "Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MS, PhD",
+     "tier": "Primary",
+     "email": "cmarti33@gmu.edu",
+     "profile_url": "https://economics.gmu.edu/people/cmarti33",
+     "match_percentage": 50
+    },
+    {
+     "name": "Flores, Thomas E.",
+     "title": "Associate Professor and Director of Graduate Programs",
+     "college": "Peace & Conflict",
+     "credentials": "BA, PhD",
+     "tier": "Primary",
+     "email": "tflores2@gmu.edu",
+     "profile_url": "https://carterschool.gmu.edu/profiles/tflores2",
+     "match_percentage": 50
+    },
+    {
      "name": "Muhlhausen, David",
      "title": "Adjunct Faculty; Research Fellow in Empirical Policy Analysis, The Heritage Foundation",
      "college": "Policy & Gov",
@@ -25,114 +114,94 @@
      "tier": "Primary",
      "email": "dmuhlhau@gmu.edu",
      "profile_url": "https://schar.gmu.edu/profiles/dmuhlhau",
-     "match_percentage": 59
-    },
-    {
-     "name": "Ray, Abhishek",
-     "title": "Assistant Professor of Information Systems and Operations Management. B. Tech 2007",
-     "college": "Business",
-     "credentials": "MBA, MS, PhD",
-     "tier": "Primary",
-     "email": "aray8@gmu.edu",
-     "profile_url": "https://business.gmu.edu/profiles/aray8",
      "match_percentage": 50
     },
     {
-     "name": "Gill, Charlotte",
+     "name": "Dorpenyo, Isidore",
      "title": "Associate Professor",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": "cgill9@gmu.edu",
-     "profile_url": "https://cls.gmu.edu/people/cgill9",
-     "match_percentage": 50
-    },
-    {
-     "name": "Lum, Cynthia",
-     "title": "Distinguished University Professor",
      "college": "Humanities & Social Sciences",
      "credentials": "BA, MS, PhD",
      "tier": "Primary",
-     "email": "clum@gmu.edu",
-     "profile_url": "https://cls.gmu.edu/people/clum",
-     "match_percentage": 50
+     "email": null,
+     "profile_url": null,
+     "match_percentage": 41
     },
     {
-     "name": "Ramsdell, Justin",
-     "title": "Associate Chair for Undergraduate Education",
-     "college": "Humanities & Social Sciences",
-     "credentials": "Professor of Psychology",
+     "name": "Lyons, Terrence P.",
+     "title": "Professor of Conflict Analysis and Resolution",
+     "college": "Peace & Conflict",
+     "credentials": "BA, MA, PhD",
      "tier": "Primary",
-     "email": "jramsde2@gmu.edu",
-     "profile_url": "https://psychology.gmu.edu/people/jramsde2",
-     "match_percentage": 50
+     "email": "tlyons1@gmu.edu",
+     "profile_url": "https://carterschool.gmu.edu/profiles/tlyons1",
+     "match_percentage": 41
     }
    ],
    "category": "Politics & Government"
   },
   {
-   "title": "MLB is ditching Pride-themed uniforms and caps \u2014 and there's nothing homophobic about it: Matt Calkins",
-   "link": "https://www.foxnews.com/outkick-sports/mlb-ditching-pride-themed-uniforms-caps-nothing-homophobic-matt-calkins",
+   "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
+   "link": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
    "tags": [
-    "Civil Rights & Discrimination",
-    "Religion & Society"
+    "Elections & Voting",
+    "Housing & Real Estate"
    ],
    "sources": [
-    "Fox News",
-    "NPR",
-    "The Guardian"
+    "BBC",
+    "The Guardian",
+    "The New York Times"
    ],
    "source_count": 3,
    "experts": [
     {
-     "name": "Burt, Jo-Marie",
-     "title": "Associate Professor",
+     "name": "Martinelli, Cesar",
+     "title": "Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MS, PhD",
+     "tier": "Primary",
+     "email": "cmarti33@gmu.edu",
+     "profile_url": "https://economics.gmu.edu/people/cmarti33",
+     "match_percentage": 50
+    },
+    {
+     "name": "Lyons, Terrence P.",
+     "title": "Professor of Conflict Analysis and Resolution",
+     "college": "Peace & Conflict",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "tlyons1@gmu.edu",
+     "profile_url": "https://carterschool.gmu.edu/profiles/tlyons1",
+     "match_percentage": 41
+    },
+    {
+     "name": "Daigle, Delton T.",
+     "title": "Term Associate Professor",
      "college": "Policy & Gov",
      "credentials": "BA, MA, PhD",
      "tier": "Primary",
-     "email": "jmburt@gmu.edu",
-     "profile_url": "https://schar.gmu.edu/profiles/jmburt",
-     "match_percentage": 68
-    },
-    {
-     "name": "Chavis, Jr. Charles L.",
-     "title": "Assistant Professor of Conflict Resolution and History",
-     "college": "Peace & Conflict",
-     "credentials": "BA, PhD",
-     "tier": "Primary",
      "email": null,
-     "profile_url": "https://carterschool.gmu.edu/profiles/cchavis2",
-     "match_percentage": 59
+     "profile_url": "https://schar.gmu.edu/profiles/ddaigle",
+     "match_percentage": 41
     },
     {
-     "name": "Dale, John G.",
-     "title": "Associate Professor",
-     "college": "Humanities & Social Sciences",
+     "name": "Rozell, Mark",
+     "title": "Dean and Professor of Public Policy; Ruth D. Hazel and John T. Hazel",
+     "college": "Policy & Gov",
      "credentials": "BA, MA, PhD",
      "tier": "Primary",
-     "email": "jdale@gmu.edu",
-     "profile_url": "https://soan.gmu.edu/people/jdale",
-     "match_percentage": 50
+     "email": null,
+     "profile_url": "https://schar.gmu.edu/profiles/mrozell",
+     "match_percentage": 41
     },
     {
-     "name": "Chen, Cher Weixia",
-     "title": "Professor, School of Integrative Studies",
+     "name": "Dorpenyo, Isidore",
+     "title": "Associate Professor",
      "college": "Humanities & Social Sciences",
-     "credentials": "MA, LLM, PhD, LLB",
-     "tier": "Primary",
-     "email": "wchen12@gmu.edu",
-     "profile_url": "https://integrative.gmu.edu/people/wchen12",
-     "match_percentage": 50
-    },
-    {
-     "name": "Gao, Lei",
-     "title": "Associate Professor of Finance",
-     "college": "Business",
-     "credentials": "BS, MS, PhD",
+     "credentials": "BA, MS, PhD",
      "tier": "Primary",
      "email": null,
      "profile_url": null,
-     "match_percentage": 41
+     "match_percentage": 32
     }
    ],
    "category": "Politics & Government"
