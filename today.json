@@ -1,24 +1,36 @@
 {
- "generated_at": "2026-12-21T20:04:14.713846+00:00",
- "headline_count": 3,
- "summary": "3 stories today, led by coverage of Politics & Government and Social Issues & Culture.",
+ "generated_at": "2026-12-22T17:51:02.712689+00:00",
+ "headline_count": 2,
+ "summary": "2 stories today, led by coverage of Politics & Government.",
  "items": [
   {
-   "title": "Vance wins Turning Point USA AmericaFest 2028 straw poll, but another name surges since last year",
-   "link": "https://www.foxnews.com/politics/vance-wins-turning-point-usa-americafest-2028-straw-poll-another-name-surges-since-last-year",
+   "title": "Trump says Red Cross headquarters will be acquired by his foundation and become part of White House \u2013 live",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
    "tags": [
-    "Elections & Voting",
     "Presidency & Executive Branch",
-    "Immigration Law & Policy",
-    "Middle East"
+    "Defense & Military Policy",
+    "Alliances & Multilateralism",
+    "Nonprofit Sector & Philanthropy"
    ],
    "sources": [
-    "Fox News",
+    "Ars Technica",
+    "BBC",
     "NPR",
+    "The Guardian",
     "The New York Times"
    ],
-   "source_count": 3,
+   "source_count": 5,
    "experts": [
+    {
+     "name": "Jaffer, Jamil",
+     "title": "Assistant Professor of Law; Founder and Executive Director",
+     "college": "Law",
+     "credentials": "BA, JD, MA",
+     "tier": "Primary",
+     "email": "jjaffer@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/jaffer_jamil_n",
+     "match_percentage": 59
+    },
     {
      "name": "Dueck, Colin",
      "title": "Professor",
@@ -30,6 +42,16 @@
      "match_percentage": 51
     },
     {
+     "name": "Rozell, Mark",
+     "title": "Dean and Professor of Public Policy; Ruth D. Hazel and John T. Hazel",
+     "college": "Policy & Gov",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://schar.gmu.edu/profiles/mrozell",
+     "match_percentage": 51
+    },
+    {
      "name": "Buckley, Francis",
      "title": "George Mason University Foundation Professor of Law",
      "college": "Law",
@@ -37,57 +59,47 @@
      "tier": "Primary",
      "email": "fbuckley@gmu.edu",
      "profile_url": "https://law.gmu.edu/directory/profiles/buckley_francis",
-     "match_percentage": 50
-    },
-    {
-     "name": "Rozell, Mark",
-     "title": "Dean and Professor of Public Policy; Ruth D. Hazel and John T. Hazel",
-     "college": "Policy & Gov",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": "https://schar.gmu.edu/profiles/mrozell",
-     "match_percentage": 50
-    },
-    {
-     "name": "Lyons, Terrence P.",
-     "title": "Professor of Conflict Analysis and Resolution",
-     "college": "Peace & Conflict",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": "tlyons1@gmu.edu",
-     "profile_url": "https://carterschool.gmu.edu/profiles/tlyons1",
      "match_percentage": 42
     },
     {
-     "name": "Flores, Thomas E.",
-     "title": "Associate Professor and Director of Graduate Programs",
-     "college": "Peace & Conflict",
-     "credentials": "BA, PhD",
+     "name": "Krauss, Michael I.",
+     "title": "Professor Emeritus of Law",
+     "college": "Law",
+     "credentials": "BA, LLM, LLB",
      "tier": "Primary",
-     "email": "tflores2@gmu.edu",
-     "profile_url": "https://carterschool.gmu.edu/profiles/tflores2",
-     "match_percentage": 34
+     "email": "mkrauss@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/krauss_michael",
+     "match_percentage": 42
     }
    ],
    "category": "Politics & Government"
   },
   {
-   "title": "Hochul declares she's 'proud to endorse' AOC in New York Senate race",
-   "link": "https://www.foxnews.com/politics/hochul-proud-endorse-aoc-new-york-senate-race",
+   "title": "Elon Musk and SpaceX donate shares worth billions to \u2018Trump accounts\u2019 for children",
+   "link": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
    "tags": [
-    "Congress & Legislation",
-    "Elections & Voting",
     "Presidency & Executive Branch",
-    "State & Local Government"
+    "Immigration Law & Policy",
+    "Immigration & Demographics"
    ],
    "sources": [
-    "Fox News",
+    "BBC",
+    "NPR",
     "The Guardian",
     "The New York Times"
    ],
-   "source_count": 3,
+   "source_count": 4,
    "experts": [
+    {
+     "name": "Buckley, Francis",
+     "title": "George Mason University Foundation Professor of Law",
+     "college": "Law",
+     "credentials": "BA, LLB, LLM",
+     "tier": "Primary",
+     "email": "fbuckley@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/buckley_francis",
+     "match_percentage": 78
+    },
     {
      "name": "Rozell, Mark",
      "title": "Dean and Professor of Public Policy; Ruth D. Hazel and John T. Hazel",
@@ -96,116 +108,40 @@
      "tier": "Primary",
      "email": null,
      "profile_url": "https://schar.gmu.edu/profiles/mrozell",
-     "match_percentage": 75
+     "match_percentage": 57
     },
     {
-     "name": "Flores, Thomas E.",
-     "title": "Associate Professor and Director of Graduate Programs",
-     "college": "Peace & Conflict",
+     "name": "Winsler, Adam",
+     "title": "Professor of Psychology",
+     "college": "Humanities & Social Sciences",
      "credentials": "BA, PhD",
      "tier": "Primary",
-     "email": "tflores2@gmu.edu",
-     "profile_url": "https://carterschool.gmu.edu/profiles/tflores2",
-     "match_percentage": 51
+     "email": "awinsler@gmu.edu",
+     "profile_url": "https://psychology.gmu.edu/people/awinsler",
+     "match_percentage": 48
     },
     {
-     "name": "McAuliffe, Terence",
-     "title": "Distinguished Visiting Professor of Practice",
-     "college": "Policy & Gov",
-     "credentials": "BA, JD",
+     "name": "Balakian, Sophia",
+     "title": "Assistant Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, PhD",
      "tier": "Primary",
-     "email": null,
-     "profile_url": "https://schar.gmu.edu/profiles/mcauliffe",
-     "match_percentage": 51
+     "email": "sbalakia@gmu.edu",
+     "profile_url": "https://integrative.gmu.edu/people/sbalakia",
+     "match_percentage": 43
     },
     {
-     "name": "Jaffer, Jamil",
-     "title": "Assistant Professor of Law; Founder and Executive Director",
-     "college": "Law",
-     "credentials": "BA, JD, MA",
-     "tier": "Primary",
-     "email": "jjaffer@gmu.edu",
-     "profile_url": "https://law.gmu.edu/directory/profiles/jaffer_jamil_n",
-     "match_percentage": 50
-    },
-    {
-     "name": "Dorpenyo, Isidore",
+     "name": "Lattanzi Shutika, Debra L.",
      "title": "Associate Professor",
      "college": "Humanities & Social Sciences",
-     "credentials": "BA, MS, PhD",
+     "credentials": "BSN, MA, PhD",
      "tier": "Primary",
      "email": null,
-     "profile_url": null,
-     "match_percentage": 42
+     "profile_url": "https://english.gmu.edu/people/dshutika",
+     "match_percentage": 39
     }
    ],
    "category": "Politics & Government"
-  },
-  {
-   "title": "Roberto Mart\u00ednez has a chance to write the USMNT\u2019s next chapter \u2013 and rewrite his own legacy | Jeff Rueter",
-   "link": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-coach-legacy-analysis",
-   "tags": [
-    "Religion & Society"
-   ],
-   "sources": [
-    "Fox News",
-    "NPR",
-    "The Guardian"
-   ],
-   "source_count": 3,
-   "experts": [
-    {
-     "name": "Alvar\u00e9, Helen",
-     "title": "Robert A. Levy Endowed Chair in Law and Liberty",
-     "college": "Law",
-     "credentials": "BS, JD, MA",
-     "tier": "Primary",
-     "email": "halvare@gmu.edu",
-     "profile_url": "https://law.gmu.edu/directory/profiles/alvare_helen",
-     "match_percentage": 82
-    },
-    {
-     "name": "Mullen, Lincoln",
-     "title": "Director",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": "lmullen@gmu.edu",
-     "profile_url": "https://historyarthistory.gmu.edu/people/lmullen",
-     "match_percentage": 74
-    },
-    {
-     "name": "Weinberger, Lael",
-     "title": "Assistant Professor of Law",
-     "college": "Law",
-     "credentials": "PhD, JD",
-     "tier": "Primary",
-     "email": "lweinber@gmu.edu",
-     "profile_url": "https://law.gmu.edu/directory/profiles/weinberger_lael",
-     "match_percentage": 74
-    },
-    {
-     "name": "DeCaroli, Robert D.",
-     "title": "Professor",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": "rdecarol@gmu.edu",
-     "profile_url": "https://historyarthistory.gmu.edu/people/rdecarol",
-     "match_percentage": 65
-    },
-    {
-     "name": "Elsisi, Sayed",
-     "title": "Associate Professor, Arabic",
-     "college": "Humanities & Social Sciences",
-     "credentials": "Specialist in Arabic Literature and Culture",
-     "tier": "Primary",
-     "email": "selsisi@gmu.edu",
-     "profile_url": "https://mcl.gmu.edu/people/selsisi",
-     "match_percentage": 65
-    }
-   ],
-   "category": "Social Issues & Culture"
   }
  ]
 }

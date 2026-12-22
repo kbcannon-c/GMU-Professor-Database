@@ -1,0 +1,147 @@
+{
+ "generated_at": "2026-12-22T17:51:02.712689+00:00",
+ "headline_count": 2,
+ "summary": "2 stories today, led by coverage of Politics & Government.",
+ "items": [
+  {
+   "title": "Trump says Red Cross headquarters will be acquired by his foundation and become part of White House \u2013 live",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+   "tags": [
+    "Presidency & Executive Branch",
+    "Defense & Military Policy",
+    "Alliances & Multilateralism",
+    "Nonprofit Sector & Philanthropy"
+   ],
+   "sources": [
+    "Ars Technica",
+    "BBC",
+    "NPR",
+    "The Guardian",
+    "The New York Times"
+   ],
+   "source_count": 5,
+   "experts": [
+    {
+     "name": "Jaffer, Jamil",
+     "title": "Assistant Professor of Law; Founder and Executive Director",
+     "college": "Law",
+     "credentials": "BA, JD, MA",
+     "tier": "Primary",
+     "email": "jjaffer@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/jaffer_jamil_n",
+     "match_percentage": 59
+    },
+    {
+     "name": "Dueck, Colin",
+     "title": "Professor",
+     "college": "Policy & Gov",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://schar.gmu.edu/profiles/cdueck",
+     "match_percentage": 51
+    },
+    {
+     "name": "Rozell, Mark",
+     "title": "Dean and Professor of Public Policy; Ruth D. Hazel and John T. Hazel",
+     "college": "Policy & Gov",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://schar.gmu.edu/profiles/mrozell",
+     "match_percentage": 51
+    },
+    {
+     "name": "Buckley, Francis",
+     "title": "George Mason University Foundation Professor of Law",
+     "college": "Law",
+     "credentials": "BA, LLB, LLM",
+     "tier": "Primary",
+     "email": "fbuckley@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/buckley_francis",
+     "match_percentage": 42
+    },
+    {
+     "name": "Krauss, Michael I.",
+     "title": "Professor Emeritus of Law",
+     "college": "Law",
+     "credentials": "BA, LLM, LLB",
+     "tier": "Primary",
+     "email": "mkrauss@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/krauss_michael",
+     "match_percentage": 42
+    }
+   ],
+   "category": "Politics & Government"
+  },
+  {
+   "title": "Elon Musk and SpaceX donate shares worth billions to \u2018Trump accounts\u2019 for children",
+   "link": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
+   "tags": [
+    "Presidency & Executive Branch",
+    "Immigration Law & Policy",
+    "Immigration & Demographics"
+   ],
+   "sources": [
+    "BBC",
+    "NPR",
+    "The Guardian",
+    "The New York Times"
+   ],
+   "source_count": 4,
+   "experts": [
+    {
+     "name": "Buckley, Francis",
+     "title": "George Mason University Foundation Professor of Law",
+     "college": "Law",
+     "credentials": "BA, LLB, LLM",
+     "tier": "Primary",
+     "email": "fbuckley@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/buckley_francis",
+     "match_percentage": 78
+    },
+    {
+     "name": "Rozell, Mark",
+     "title": "Dean and Professor of Public Policy; Ruth D. Hazel and John T. Hazel",
+     "college": "Policy & Gov",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://schar.gmu.edu/profiles/mrozell",
+     "match_percentage": 57
+    },
+    {
+     "name": "Winsler, Adam",
+     "title": "Professor of Psychology",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, PhD",
+     "tier": "Primary",
+     "email": "awinsler@gmu.edu",
+     "profile_url": "https://psychology.gmu.edu/people/awinsler",
+     "match_percentage": 48
+    },
+    {
+     "name": "Balakian, Sophia",
+     "title": "Assistant Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, PhD",
+     "tier": "Primary",
+     "email": "sbalakia@gmu.edu",
+     "profile_url": "https://integrative.gmu.edu/people/sbalakia",
+     "match_percentage": 43
+    },
+    {
+     "name": "Lattanzi Shutika, Debra L.",
+     "title": "Associate Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BSN, MA, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://english.gmu.edu/people/dshutika",
+     "match_percentage": 39
+    }
+   ],
+   "category": "Politics & Government"
+  }
+ ]
+}
