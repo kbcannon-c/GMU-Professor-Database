@@ -1,0 +1,284 @@
+{
+ "generated_at": "2026-12-23T17:44:21.417854+00:00",
+ "headline_count": 4,
+ "summary": "4 stories today, led by coverage of Politics & Government and Foreign Policy & Security.",
+ "items": [
+  {
+   "title": "\u20182027 can\u2019t come soon enough\u2019: Senate Democrats are eager to take on Trump\u2019s agenda in new Congress \u2013 live",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
+   "tags": [
+    "Congress & Legislation",
+    "Presidency & Executive Branch",
+    "Supreme Court & Constitutional Law",
+    "Consumer Finance & Banking"
+   ],
+   "sources": [
+    "Ars Technica",
+    "NPR",
+    "The Guardian",
+    "The New York Times"
+   ],
+   "source_count": 4,
+   "experts": [
+    {
+     "name": "Zywicki, Todd",
+     "title": "George Mason University Foundation Professor of Law",
+     "college": "Law",
+     "credentials": "AB, MA, JD",
+     "tier": "Primary",
+     "email": "tzywick2@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/zywicki_todd",
+     "match_percentage": 43
+    },
+    {
+     "name": "Jaffer, Jamil",
+     "title": "Assistant Professor of Law; Founder and Executive Director",
+     "college": "Law",
+     "credentials": "BA, JD, MA",
+     "tier": "Primary",
+     "email": "jjaffer@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/jaffer_jamil_n",
+     "match_percentage": 34
+    },
+    {
+     "name": "Plotnick, Jeremy",
+     "title": "Instructional Assistant Professor of Business Foundations",
+     "college": "Business",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "jplotnic@gmu.edu",
+     "profile_url": "https://business.gmu.edu/profiles/jplotnic",
+     "match_percentage": 34
+    },
+    {
+     "name": "Kim, Sojung",
+     "title": "Associate Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://communication.gmu.edu/people/skim205",
+     "match_percentage": 34
+    },
+    {
+     "name": "Horstmeyer, Derek",
+     "title": "Instructional Professor of Finance",
+     "college": "Business",
+     "credentials": "BS, MS, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": null,
+     "match_percentage": 26
+    }
+   ],
+   "category": "Politics & Government"
+  },
+  {
+   "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+   "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "Criminal Justice & Policing",
+    "Gun Policy & Second Amendment",
+    "Social Media & Disinformation"
+   ],
+   "sources": [
+    "Ars Technica",
+    "BBC",
+    "MIT Technology Review",
+    "The Guardian",
+    "The New York Times"
+   ],
+   "source_count": 5,
+   "experts": [
+    {
+     "name": "Foudray, Chelsea",
+     "title": "Postdoctoral Fellow, Criminology, Law and Society",
+     "college": "Humanities & Social Sciences",
+     "credentials": "MA, PhD",
+     "tier": "Primary",
+     "email": "mvandijk@gmu.edu",
+     "profile_url": "https://cls.gmu.edu/people/mvandijk",
+     "match_percentage": 48
+    },
+    {
+     "name": "Karmegam, Sabari Rajan",
+     "title": "Assistant Professor of Information Systems and Operations Management. BE 2002",
+     "college": "Business",
+     "credentials": "MBA, PhD",
+     "tier": "Primary",
+     "email": "skarmega@gmu.edu",
+     "profile_url": "https://business.gmu.edu/profiles/skarmega",
+     "match_percentage": 39
+    },
+    {
+     "name": "Kim, Sojung",
+     "title": "Associate Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://communication.gmu.edu/people/skim205",
+     "match_percentage": 39
+    },
+    {
+     "name": "Romano, Arthur",
+     "title": "Associate Professor of Conflict Analysis and Resolution",
+     "college": "Peace & Conflict",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "aromano7@gmu.edu",
+     "profile_url": "https://carterschool.gmu.edu/profiles/aromano7",
+     "match_percentage": 39
+    },
+    {
+     "name": "Muhlhausen, David",
+     "title": "Adjunct Faculty; Research Fellow in Empirical Policy Analysis, The Heritage Foundation",
+     "college": "Policy & Gov",
+     "credentials": null,
+     "tier": "Primary",
+     "email": "dmuhlhau@gmu.edu",
+     "profile_url": "https://schar.gmu.edu/profiles/dmuhlhau",
+     "match_percentage": 39
+    }
+   ],
+   "category": "Politics & Government"
+  },
+  {
+   "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+   "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "Presidency & Executive Branch",
+    "Housing & Real Estate",
+    "Social Media & Disinformation"
+   ],
+   "sources": [
+    "BBC",
+    "NPR",
+    "The New York Times"
+   ],
+   "source_count": 3,
+   "experts": [
+    {
+     "name": "Kim, Sojung",
+     "title": "Associate Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://communication.gmu.edu/people/skim205",
+     "match_percentage": 48
+    },
+    {
+     "name": "Dueck, Colin",
+     "title": "Professor",
+     "college": "Policy & Gov",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://schar.gmu.edu/profiles/cdueck",
+     "match_percentage": 48
+    },
+    {
+     "name": "Karmegam, Sabari Rajan",
+     "title": "Assistant Professor of Information Systems and Operations Management. BE 2002",
+     "college": "Business",
+     "credentials": "MBA, PhD",
+     "tier": "Primary",
+     "email": "skarmega@gmu.edu",
+     "profile_url": "https://business.gmu.edu/profiles/skarmega",
+     "match_percentage": 39
+    },
+    {
+     "name": "Greenberg, Nathaniel",
+     "title": "Associate Professor of Arabic",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "ngreenbe@gmu.edu",
+     "profile_url": "https://mcl.gmu.edu/people/ngreenbe",
+     "match_percentage": 39
+    },
+    {
+     "name": "Buckley, Francis",
+     "title": "George Mason University Foundation Professor of Law",
+     "college": "Law",
+     "credentials": "BA, LLB, LLM",
+     "tier": "Primary",
+     "email": "fbuckley@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/buckley_francis",
+     "match_percentage": 39
+    }
+   ],
+   "category": "Politics & Government"
+  },
+  {
+   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "Middle East",
+    "Defense & Military Policy",
+    "Energy Policy"
+   ],
+   "sources": [
+    "BBC",
+    "NPR",
+    "The Guardian",
+    "The New York Times"
+   ],
+   "source_count": 4,
+   "experts": [
+    {
+     "name": "Gopin, Marc",
+     "title": "James H. Laue Professor of World Religions",
+     "college": "Peace & Conflict",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "mgopin@gmu.edu",
+     "profile_url": "https://carterschool.gmu.edu/profiles/mgopin",
+     "match_percentage": 57
+    },
+    {
+     "name": "Amr, Hady",
+     "title": "Affiliate Faculty, the Carter School for Peace and Conflict Resolution, and the Schar School of Policy and Government",
+     "college": "Peace & Conflict",
+     "credentials": null,
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://carterschool.gmu.edu/profiles/hamr",
+     "match_percentage": 57
+    },
+    {
+     "name": "Hayden, Michael V.",
+     "title": "Distinguished Visiting Professor",
+     "college": "Policy & Gov",
+     "credentials": "BA, MA",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://schar.gmu.edu/profiles/mhayden4",
+     "match_percentage": 57
+    },
+    {
+     "name": "Amireh, Amal",
+     "title": "Associate Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "aamireh@gmu.edu",
+     "profile_url": "https://english.gmu.edu/people/aamireh",
+     "match_percentage": 48
+    },
+    {
+     "name": "Kirkpatrick, Jesse",
+     "title": "Research Associate Professor, Philosophy",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BS, PhD",
+     "tier": "Primary",
+     "email": "jkirkpat@gmu.edu",
+     "profile_url": "https://philosophy.gmu.edu/people/jkirkpat",
+     "match_percentage": 48
+    }
+   ],
+   "category": "Foreign Policy & Security"
+  }
+ ]
+}
