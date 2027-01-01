@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-31T18:25:18.939888+00:00",
- "headline_count": 4,
- "summary": "4 stories today, led by coverage of Politics & Government and Social Issues & Culture.",
+ "generated_at": "2027-01-01T18:44:27.149916+00:00",
+ "headline_count": 1,
+ "summary": "1 story today, led by coverage of Climate & Environment.",
  "items": [
   {
-   "title": "California's Rose Parade postponed for first time ever over relentless storm",
-   "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+   "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+   "link": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
    "tags": [
-    "State & Local Government",
-    "Public Health & Pandemic Preparedness",
     "Extreme Weather & Natural Disasters",
-    "History & Historical Scholarship"
+    "State & Local Government"
    ],
    "sources": [
+    "Ars Technica",
     "BBC",
+    "NPR",
     "The Guardian",
     "The New York Times"
    ],
-   "source_count": 3,
+   "source_count": 5,
    "experts": [
     {
      "name": "Moller Ferreira, Celso",
@@ -27,218 +27,7 @@
      "tier": "Primary",
      "email": null,
      "profile_url": null,
-     "match_percentage": 42
-    },
-    {
-     "name": "Geloso, Vincent J.",
-     "title": "Assistant Professor",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BS, MA, PhD",
-     "tier": "Primary",
-     "email": "vgeloso@gmu.edu",
-     "profile_url": "https://economics.gmu.edu/people/vgeloso",
-     "match_percentage": 42
-    },
-    {
-     "name": "Maibach, Edward",
-     "title": "University Professor and Director of Center for Climate Change Communication",
-     "college": "Science",
-     "credentials": "BA, MPH, PhD",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": "https://science.gmu.edu/directory/edward-maibach",
-     "match_percentage": 42
-    },
-    {
-     "name": "Genetin-Pilawa, C. Joseph",
-     "title": "Associate Professor of History",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": "cgenetin@gmu.edu",
-     "profile_url": "https://historyarthistory.gmu.edu/people/cgenetin",
-     "match_percentage": 34
-    },
-    {
-     "name": "Lair, Meredith H.",
-     "title": "Associate Professor",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, PhD",
-     "tier": "Primary",
-     "email": "mlair@gmu.edu",
-     "profile_url": "https://historyarthistory.gmu.edu/people/mlair",
-     "match_percentage": 34
-    }
-   ],
-   "category": "Politics & Government"
-  },
-  {
-   "title": "Iran declares it's 'ready for war' as Trump reportedly weighs renewed military strikes",
-   "link": "https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes",
-   "tags": [
-    "Presidency & Executive Branch",
-    "Middle East",
-    "Defense & Military Policy"
-   ],
-   "sources": [
-    "BBC",
-    "Fox News",
-    "The New York Times"
-   ],
-   "source_count": 3,
-   "experts": [
-    {
-     "name": "Amr, Hady",
-     "title": "Affiliate Faculty, the Carter School for Peace and Conflict Resolution, and the Schar School of Policy and Government",
-     "college": "Peace & Conflict",
-     "credentials": null,
-     "tier": "Primary",
-     "email": null,
-     "profile_url": "https://carterschool.gmu.edu/profiles/hamr",
-     "match_percentage": 57
-    },
-    {
-     "name": "Dueck, Colin",
-     "title": "Professor",
-     "college": "Policy & Gov",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": "https://schar.gmu.edu/profiles/cdueck",
-     "match_percentage": 57
-    },
-    {
-     "name": "Jaffer, Jamil",
-     "title": "Assistant Professor of Law; Founder and Executive Director",
-     "college": "Law",
-     "credentials": "BA, JD, MA",
-     "tier": "Primary",
-     "email": "jjaffer@gmu.edu",
-     "profile_url": "https://law.gmu.edu/directory/profiles/jaffer_jamil_n",
-     "match_percentage": 52
-    },
-    {
-     "name": "Buckley, Francis",
-     "title": "George Mason University Foundation Professor of Law",
-     "college": "Law",
-     "credentials": "BA, LLB, LLM",
-     "tier": "Primary",
-     "email": "fbuckley@gmu.edu",
-     "profile_url": "https://law.gmu.edu/directory/profiles/buckley_francis",
-     "match_percentage": 48
-    },
-    {
-     "name": "Krauss, Michael I.",
-     "title": "Professor Emeritus of Law",
-     "college": "Law",
-     "credentials": "BA, LLM, LLB",
-     "tier": "Primary",
-     "email": "mkrauss@gmu.edu",
-     "profile_url": "https://law.gmu.edu/directory/profiles/krauss_michael",
-     "match_percentage": 48
-    }
-   ],
-   "category": "Politics & Government"
-  },
-  {
-   "title": "In Memoriam 2026: Honoring Mike Ditka, Lou Holtz, Tom Jackson and the sports legends who left legacies",
-   "link": "https://www.foxnews.com/outkick-sports/memoriam-2026-honoring-mike-ditka-lou-holtz-tom-jackson-sports-legends-left-legacies",
-   "tags": [
-    "History & Historical Scholarship",
-    "Sports Medicine & Youth Athletics"
-   ],
-   "sources": [
-    "Ars Technica",
-    "Fox News",
-    "The Guardian"
-   ],
-   "source_count": 3,
-   "experts": [
-    {
-     "name": "Esherick, Craig",
-     "title": "Professor of Sport Management",
-     "college": "Ed & Human Development",
-     "credentials": "JD",
-     "tier": "Primary",
-     "email": "cesheric@gmu.edu",
-     "profile_url": "https://cehd.gmu.edu/people/faculty/cesheric/",
-     "match_percentage": 68
-    },
-    {
-     "name": "Mullen, Lincoln",
-     "title": "Director",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": "lmullen@gmu.edu",
-     "profile_url": "https://historyarthistory.gmu.edu/people/lmullen",
-     "match_percentage": 59
-    },
-    {
-     "name": "Smith, Suzanne E.",
-     "title": "Professor of History",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": "smisuze@gmu.edu",
-     "profile_url": "https://aaas.gmu.edu/people/smisuze",
-     "match_percentage": 59
-    },
-    {
-     "name": "Zagarri, Rosemarie",
-     "title": "University Professor of History",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": "rzagarri@gmu.edu",
-     "profile_url": "https://historyarthistory.gmu.edu/people/rzagarri",
-     "match_percentage": 59
-    },
-    {
-     "name": "Geloso, Vincent J.",
-     "title": "Assistant Professor",
-     "college": "Humanities & Social Sciences",
-     "credentials": "BS, MA, PhD",
-     "tier": "Primary",
-     "email": "vgeloso@gmu.edu",
-     "profile_url": "https://economics.gmu.edu/people/vgeloso",
      "match_percentage": 50
-    }
-   ],
-   "category": "Social Issues & Culture"
-  },
-  {
-   "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
-   "link": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
-   "tags": [
-    "State & Local Government"
-   ],
-   "sources": [
-    "BBC",
-    "NPR",
-    "The Guardian"
-   ],
-   "source_count": 3,
-   "experts": [
-    {
-     "name": "Rozell, Mark",
-     "title": "Dean and Professor of Public Policy; Ruth D. Hazel and John T. Hazel",
-     "college": "Policy & Gov",
-     "credentials": "BA, MA, PhD",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": "https://schar.gmu.edu/profiles/mrozell",
-     "match_percentage": 82
-    },
-    {
-     "name": "McAuliffe, Terence",
-     "title": "Distinguished Visiting Professor of Practice",
-     "college": "Policy & Gov",
-     "credentials": "BA, JD",
-     "tier": "Primary",
-     "email": null,
-     "profile_url": "https://schar.gmu.edu/profiles/mcauliffe",
-     "match_percentage": 74
     },
     {
      "name": "Holton, Anne",
@@ -248,30 +37,40 @@
      "tier": "Primary",
      "email": "aholton2@gmu.edu",
      "profile_url": "https://cehd.gmu.edu/people/faculty/aholton2/",
-     "match_percentage": 65
+     "match_percentage": 41
     },
     {
-     "name": "Shahrokhi, Farnoosh",
-     "title": "Associate Professor of Education",
-     "college": "Ed & Human Development",
-     "credentials": "EdD",
-     "tier": "Secondary",
-     "email": "fshahrok@gmu.edu",
-     "profile_url": "https://cehd.gmu.edu/people/faculty/fshahrokhi/",
-     "match_percentage": 65
-    },
-    {
-     "name": "Marshall, Maureen E.",
-     "title": "Assistant Professor of Education",
-     "college": "Ed & Human Development",
-     "credentials": "EdD",
-     "tier": "Secondary",
+     "name": "Lattanzi, David A.",
+     "title": "Associate Professor",
+     "college": "Engineering & Computing",
+     "credentials": "BS, MS, PhD",
+     "tier": "Primary",
      "email": null,
-     "profile_url": "https://cehd.gmu.edu/people/faculty/mmarsh22/",
-     "match_percentage": 65
+     "profile_url": "https://cec.gmu.edu/profiles/dlattanz",
+     "match_percentage": 32
+    },
+    {
+     "name": "McAuliffe, Terence",
+     "title": "Distinguished Visiting Professor of Practice",
+     "college": "Policy & Gov",
+     "credentials": "BA, JD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://schar.gmu.edu/profiles/mcauliffe",
+     "match_percentage": 32
+    },
+    {
+     "name": "Rozell, Mark",
+     "title": "Dean and Professor of Public Policy; Ruth D. Hazel and John T. Hazel",
+     "college": "Policy & Gov",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": null,
+     "profile_url": "https://schar.gmu.edu/profiles/mrozell",
+     "match_percentage": 32
     }
    ],
-   "category": "Politics & Government"
+   "category": "Climate & Environment"
   }
  ]
 }
