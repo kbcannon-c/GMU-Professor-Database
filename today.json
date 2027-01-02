@@ -1,23 +1,24 @@
 {
- "generated_at": "2027-01-01T18:44:27.149916+00:00",
- "headline_count": 1,
- "summary": "1 story today, led by coverage of Climate & Environment.",
+ "generated_at": "2027-01-02T17:15:33.723728+00:00",
+ "headline_count": 2,
+ "summary": "2 stories today, led by coverage of Climate & Environment and Foreign Policy & Security.",
  "items": [
   {
-   "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
-   "link": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
+   "title": "Rose Bowl postponed for first time as flooding and tornado threat batter southern California",
+   "link": "https://www.theguardian.com/sport/2027/jan/01/rose-bowl-postponed-wake-forest-texas-california-flooding",
    "tags": [
     "Extreme Weather & Natural Disasters",
-    "State & Local Government"
+    "State & Local Government",
+    "Criminal Justice & Policing",
+    "History & Historical Scholarship"
    ],
    "sources": [
-    "Ars Technica",
     "BBC",
     "NPR",
     "The Guardian",
     "The New York Times"
    ],
-   "source_count": 5,
+   "source_count": 4,
    "experts": [
     {
      "name": "Moller Ferreira, Celso",
@@ -27,37 +28,37 @@
      "tier": "Primary",
      "email": null,
      "profile_url": null,
-     "match_percentage": 50
+     "match_percentage": 42
     },
     {
-     "name": "Holton, Anne",
-     "title": "Professor of Education",
-     "college": "Ed & Human Development",
-     "credentials": "JD",
-     "tier": "Primary",
-     "email": "aholton2@gmu.edu",
-     "profile_url": "https://cehd.gmu.edu/people/faculty/aholton2/",
-     "match_percentage": 41
-    },
-    {
-     "name": "Lattanzi, David A.",
+     "name": "Gill, Charlotte",
      "title": "Associate Professor",
-     "college": "Engineering & Computing",
-     "credentials": "BS, MS, PhD",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
      "tier": "Primary",
-     "email": null,
-     "profile_url": "https://cec.gmu.edu/profiles/dlattanz",
-     "match_percentage": 32
+     "email": "cgill9@gmu.edu",
+     "profile_url": "https://cls.gmu.edu/people/cgill9",
+     "match_percentage": 42
     },
     {
-     "name": "McAuliffe, Terence",
-     "title": "Distinguished Visiting Professor of Practice",
-     "college": "Policy & Gov",
-     "credentials": "BA, JD",
+     "name": "Lum, Cynthia",
+     "title": "Distinguished University Professor",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MS, PhD",
      "tier": "Primary",
-     "email": null,
-     "profile_url": "https://schar.gmu.edu/profiles/mcauliffe",
-     "match_percentage": 32
+     "email": "clum@gmu.edu",
+     "profile_url": "https://cls.gmu.edu/people/clum",
+     "match_percentage": 42
+    },
+    {
+     "name": "Zagarri, Rosemarie",
+     "title": "University Professor of History",
+     "college": "Humanities & Social Sciences",
+     "credentials": "BA, MA, PhD",
+     "tier": "Primary",
+     "email": "rzagarri@gmu.edu",
+     "profile_url": "https://historyarthistory.gmu.edu/people/rzagarri",
+     "match_percentage": 34
     },
     {
      "name": "Rozell, Mark",
@@ -67,10 +68,79 @@
      "tier": "Primary",
      "email": null,
      "profile_url": "https://schar.gmu.edu/profiles/mrozell",
-     "match_percentage": 32
+     "match_percentage": 34
     }
    ],
    "category": "Climate & Environment"
+  },
+  {
+   "title": "Trump unleashes fury on Iranian regime in assault he says dwarfed Epic Fury\u2019s opening strikes",
+   "link": "https://www.foxnews.com/politics/trump-unleashes-fury-iranian-regime-assault-he-says-dwarfed-epic-furys-opening-strikes",
+   "tags": [
+    "Defense & Military Policy",
+    "Presidency & Executive Branch"
+   ],
+   "sources": [
+    "BBC",
+    "Fox News",
+    "NPR",
+    "The Guardian",
+    "The New York Times"
+   ],
+   "source_count": 5,
+   "experts": [
+    {
+     "name": "Jaffer, Jamil",
+     "title": "Assistant Professor of Law; Founder and Executive Director",
+     "college": "Law",
+     "credentials": "BA, JD, MA",
+     "tier": "Primary",
+     "email": "jjaffer@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/jaffer_jamil_n",
+     "match_percentage": 74
+    },
+    {
+     "name": "Nowzari, Cameron",
+     "title": "Associate Professor",
+     "college": "Engineering & Computing",
+     "credentials": "BS, MS, PhD",
+     "tier": "Primary",
+     "email": "cnowzari@gmu.edu",
+     "profile_url": "https://cec.gmu.edu/profiles/cnowzari",
+     "match_percentage": 59
+    },
+    {
+     "name": "Wijesekera, Duminda",
+     "title": "Professor",
+     "college": "Engineering & Computing",
+     "credentials": "BSc, MS, PhD",
+     "tier": "Primary",
+     "email": "dwijesek@gmu.edu",
+     "profile_url": "https://cec.gmu.edu/profiles/dwijesek",
+     "match_percentage": 59
+    },
+    {
+     "name": "McCue-Weil, Leigh",
+     "title": "Professor and Department Chair",
+     "college": "Engineering & Computing",
+     "credentials": "BSE, MSE, PhD",
+     "tier": "Primary",
+     "email": "lmccuewe@gmu.edu",
+     "profile_url": "https://cec.gmu.edu/profiles/lmccuewe",
+     "match_percentage": 59
+    },
+    {
+     "name": "Krauss, Michael I.",
+     "title": "Professor Emeritus of Law",
+     "college": "Law",
+     "credentials": "BA, LLM, LLB",
+     "tier": "Primary",
+     "email": "mkrauss@gmu.edu",
+     "profile_url": "https://law.gmu.edu/directory/profiles/krauss_michael",
+     "match_percentage": 59
+    }
+   ],
+   "category": "Foreign Policy & Security"
   }
  ]
 }
